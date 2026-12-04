@@ -184113,18 +184113,18 @@
       "date": "2026-12-04",
       "weekday": "週五",
       "fullDateLabel": "2026-12-04 (週五)",
-      "fxRate": 33.02,
+      "fxRate": 32.97,
       "taiexPrice": 40963,
       "taiexChangePct": -2.57,
       "macro": {
         "regime": "HAWKISH_INFLATION",
-        "regimeLabel": "🔴 VIX=20.49 避險升溫・ERC風控防禦",
+        "regimeLabel": "🔴 VIX=20.01 避險升溫・ERC風控防禦",
         "regimeColor": "#ff8a80",
-        "fedRate": "4.21%",
-        "us10yYield": "5.08%",
-        "vixIndex": "20.49▲",
+        "fedRate": "4.22%",
+        "us10yYield": "5.07%",
+        "vixIndex": "20.01▲",
         "stressMultText": "1.40x🚨(VIX壓力)",
-        "borrowHeatText": "1.62x▲(搶券)",
+        "borrowHeatText": "1.6x▲(搶券)",
         "macroScore": -2,
         "headlines": [
           {
@@ -184134,13 +184134,13 @@
           },
           {
             "tag": "📰台股即時頭條",
-            "title": "外資對台積電冷到21年低點 持股降至68% ADR溢價縮水 回流契機浮現？ - UDN",
-            "score": 1
+            "title": "【1204台股盤後】台積電領跌重挫1080點失守4萬1！聚焦FOMC決議與AI變數，營收創高模範生鎖定【騰輝電子-KY】、【鴻海】、【事欣科】｜豐雲學堂2026 年 12 月 - 永豐金證券",
+            "score": 2
           },
           {
             "tag": "📰台股即時頭條",
-            "title": "今日漲停股｜台股開高走低重挫逾千點，資安軟體與電子代工逆勢突圍，金寶、零壹、康霈齊亮燈 1204 - 永豐金證券",
-            "score": 2
+            "title": "外資對台積電冷到21年低點 持股降至68% ADR溢價縮水 回流契機浮現？ - UDN",
+            "score": 1
           },
           {
             "tag": "📰台股即時頭條",
@@ -184149,7 +184149,7 @@
           },
           {
             "tag": "🌐真實總經與台指期實盤",
-            "title": "【台美實盤同步】加權指數 40,963 點 (-2.57%)｜VIX 20.49▲｜10Y美債 5.08%｜匯率 33.02",
+            "title": "【台美實盤同步】加權指數 40,963 點 (-2.57%)｜VIX 20.01▲｜10Y美債 5.07%｜匯率 32.97",
             "score": -2
           }
         ]
@@ -184208,7 +184208,7 @@
         }
       ],
       "totalMarketCount": 2663,
-      "chapterTitle": "全台股四板塊實盤 (2663檔同步｜更新 18:47:45)",
+      "chapterTitle": "全台股四板塊實盤 (2663檔同步｜更新 21:37:40)",
       "usAssets": [
         {
           "id": "NVDA 輝達 (NVIDIA)",
