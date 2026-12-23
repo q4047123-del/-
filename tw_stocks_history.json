@@ -175464,43 +175464,43 @@
       "date": "2026-12-23",
       "weekday": "週三",
       "fullDateLabel": "2026-12-23 (週三)",
-      "fxRate": 33.11,
+      "fxRate": 33.06,
       "taiexPrice": 37271,
       "taiexChangePct": -5.69,
       "macro": {
         "regime": "HAWKISH_INFLATION",
-        "regimeLabel": "🔴 殖利率5.01%壓抑・震盪防禦",
+        "regimeLabel": "🔴 殖利率5.02%壓抑・震盪防禦",
         "regimeColor": "#ff8a80",
-        "fedRate": "4.30%",
-        "us10yYield": "5.01%▲",
-        "vixIndex": "17.00▼",
+        "fedRate": "4.34%",
+        "us10yYield": "5.02%",
+        "vixIndex": "17.27▲",
         "stressMultText": "1.00x🟢(正常)",
-        "borrowHeatText": "1.45x▲(搶券)",
+        "borrowHeatText": "1.46x▲(搶券)",
         "macroScore": -2,
         "headlines": [
+          {
+            "tag": "📰台股即時頭條",
+            "title": "台積電將超車輝達？美媒點名「3檔AI股」挑戰7.1兆美元市值 「護國神山」成長門檻最低 - Yahoo股市",
+            "score": 1
+          },
+          {
+            "tag": "📰台股即時頭條",
+            "title": "【1224台股盤前】急殺1,396點外資反手買超約略104億！盤面動能猶存蓄勢反彈，動能排行鎖定【中華資安】【安碁資訊】【浩鼎】｜豐雲學堂2026 年 12 月 - 永豐金證券",
+            "score": 2
+          },
+          {
+            "tag": "📰台股即時頭條",
+            "title": "台股暴跌1396點！聯電只排第2外資賣超第1是「它」4天狠砍9.89萬張 - 自由財經",
+            "score": -2
+          },
           {
             "tag": "📰台股即時頭條",
             "title": "台積電跌破五日線！美晶片管制＋OpenAI大砍硬體支出衝擊 分析師：2000元有撐 - Yahoo股市",
             "score": -2
           },
           {
-            "tag": "📰台股即時頭條",
-            "title": "2027台股封關日、開紅盤是哪天？台股休市行事曆，交易時間、交易單位｜豐雲學堂2026 年 12 月 - 永豐金證券",
-            "score": 1
-          },
-          {
-            "tag": "📰台股即時頭條",
-            "title": "美股進場良機來了？外媒曝台積電內部人士最近在「這價位」買進 - 經濟日報",
-            "score": 1
-          },
-          {
-            "tag": "📰台股即時頭條",
-            "title": "快訊／台股慘跌1396點　台積電下挫80元至2065 - ETtoday財經雲",
-            "score": -2
-          },
-          {
             "tag": "🌐真實總經與台指期實盤",
-            "title": "【台美實盤同步】加權指數 37,271 點 (-5.69%)｜VIX 17.0▼｜10Y美債 5.01%▲｜匯率 33.11",
+            "title": "【台美實盤同步】加權指數 37,271 點 (-5.69%)｜VIX 17.27▲｜10Y美債 5.02%｜匯率 33.06",
             "score": -2
           }
         ]
@@ -175558,8 +175558,8 @@
           "settlementDate": "2026-11-18"
         }
       ],
-      "totalMarketCount": 1681,
-      "chapterTitle": "全台股四板塊實盤 (1681檔同步｜更新 14:42:04)",
+      "totalMarketCount": 1686,
+      "chapterTitle": "全台股四板塊實盤 (1686檔同步｜更新 22:10:24)",
       "usAssets": [
         {
           "id": "NVDA 輝達 (NVIDIA)",
@@ -176300,10 +176300,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 185.92,
-          "high": 294.78,
-          "low": 283.22,
-          "price": 289.0,
-          "changePct": 55.44,
+          "high": 301.92,
+          "low": 290.08,
+          "price": 296.0,
+          "changePct": 59.21,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -176314,7 +176314,35 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7974 數聯資安 現價 $289.0 (+55.44%)，量 500 張",
+              "title": "🚀【興櫃】7974 數聯資安 現價 $296.0 (+59.21%)，量 500 張",
+              "score": 2
+            }
+          ]
+        },
+        {
+          "id": "7943 鴻璟科技",
+          "code": "7943",
+          "name": "鴻璟科技",
+          "boardType": "EMERGING",
+          "isKY": false,
+          "sectorCat": "EMERGING_STAR",
+          "assetType": "STOCK",
+          "open": 59.07,
+          "high": 84.66,
+          "low": 81.34,
+          "price": 83.0,
+          "changePct": 40.51,
+          "volLots": 500,
+          "pe": 26.5,
+          "yield": 1.3,
+          "fairValue": 59.07,
+          "allowMarginShort": false,
+          "allowSBL": false,
+          "sblFeeRate": 9.5,
+          "haltReason": "興櫃無融券制度(無漲跌幅限制)",
+          "news": [
+            {
+              "title": "🚀【興櫃】7943 鴻璟科技 現價 $83.0 (+40.51%)，量 500 張",
               "score": 2
             }
           ]
@@ -176328,10 +176356,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 9.49,
-          "high": 13.01,
-          "low": 12.49,
-          "price": 12.75,
-          "changePct": 34.35,
+          "high": 12.9,
+          "low": 12.4,
+          "price": 12.65,
+          "changePct": 33.3,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -176342,35 +176370,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7745 紅陽 現價 $12.75 (+34.35%)，量 500 張",
-              "score": 2
-            }
-          ]
-        },
-        {
-          "id": "3194 圓方科技",
-          "code": "3194",
-          "name": "圓方科技",
-          "boardType": "EMERGING",
-          "isKY": false,
-          "sectorCat": "EMERGING_STAR",
-          "assetType": "STOCK",
-          "open": 26.68,
-          "high": 35.39,
-          "low": 34.01,
-          "price": 34.7,
-          "changePct": 30.06,
-          "volLots": 500,
-          "pe": 26.5,
-          "yield": 1.3,
-          "fairValue": 26.68,
-          "allowMarginShort": false,
-          "allowSBL": false,
-          "sblFeeRate": 9.5,
-          "haltReason": "興櫃無融券制度(無漲跌幅限制)",
-          "news": [
-            {
-              "title": "🚀【興櫃】3194 圓方科技 現價 $34.7 (+30.06%)，量 500 張",
+              "title": "🚀【興櫃】7745 紅陽 現價 $12.65 (+33.3%)，量 500 張",
               "score": 2
             }
           ]
@@ -177004,10 +177004,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 185.92,
-          "high": 294.78,
-          "low": 283.22,
-          "price": 289.0,
-          "changePct": 55.44,
+          "high": 301.92,
+          "low": 290.08,
+          "price": 296.0,
+          "changePct": 59.21,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -177018,7 +177018,35 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7974 數聯資安 現價 $289.0 (+55.44%)，量 500 張",
+              "title": "🚀【興櫃】7974 數聯資安 現價 $296.0 (+59.21%)，量 500 張",
+              "score": 2
+            }
+          ]
+        },
+        {
+          "id": "7943 鴻璟科技",
+          "code": "7943",
+          "name": "鴻璟科技",
+          "boardType": "EMERGING",
+          "isKY": false,
+          "sectorCat": "EMERGING_STAR",
+          "assetType": "STOCK",
+          "open": 59.07,
+          "high": 84.66,
+          "low": 81.34,
+          "price": 83.0,
+          "changePct": 40.51,
+          "volLots": 500,
+          "pe": 26.5,
+          "yield": 1.3,
+          "fairValue": 59.07,
+          "allowMarginShort": false,
+          "allowSBL": false,
+          "sblFeeRate": 9.5,
+          "haltReason": "興櫃無融券制度(無漲跌幅限制)",
+          "news": [
+            {
+              "title": "🚀【興櫃】7943 鴻璟科技 現價 $83.0 (+40.51%)，量 500 張",
               "score": 2
             }
           ]
@@ -177032,10 +177060,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 9.49,
-          "high": 13.01,
-          "low": 12.49,
-          "price": 12.75,
-          "changePct": 34.35,
+          "high": 12.9,
+          "low": 12.4,
+          "price": 12.65,
+          "changePct": 33.3,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -177046,35 +177074,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7745 紅陽 現價 $12.75 (+34.35%)，量 500 張",
-              "score": 2
-            }
-          ]
-        },
-        {
-          "id": "3194 圓方科技",
-          "code": "3194",
-          "name": "圓方科技",
-          "boardType": "EMERGING",
-          "isKY": false,
-          "sectorCat": "EMERGING_STAR",
-          "assetType": "STOCK",
-          "open": 26.68,
-          "high": 35.39,
-          "low": 34.01,
-          "price": 34.7,
-          "changePct": 30.06,
-          "volLots": 500,
-          "pe": 26.5,
-          "yield": 1.3,
-          "fairValue": 26.68,
-          "allowMarginShort": false,
-          "allowSBL": false,
-          "sblFeeRate": 9.5,
-          "haltReason": "興櫃無融券制度(無漲跌幅限制)",
-          "news": [
-            {
-              "title": "🚀【興櫃】3194 圓方科技 現價 $34.7 (+30.06%)，量 500 張",
+              "title": "🚀【興櫃】7745 紅陽 現價 $12.65 (+33.3%)，量 500 張",
               "score": 2
             }
           ]
@@ -177669,10 +177669,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 30.75,
-          "high": 29.94,
-          "low": 28.76,
-          "price": 29.35,
-          "changePct": -4.55,
+          "high": 30.6,
+          "low": 29.4,
+          "price": 30.0,
+          "changePct": -2.44,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -177683,7 +177683,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】1260 富味鄉 現價 $29.35 (-4.55%)，量 500 張",
+              "title": "🚀【興櫃】1260 富味鄉 現價 $30.0 (-2.44%)，量 500 張",
               "score": -1
             }
           ]
@@ -177725,10 +177725,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 59.01,
-          "high": 60.18,
-          "low": 57.82,
-          "price": 59.0,
-          "changePct": -0.02,
+          "high": 60.38,
+          "low": 58.02,
+          "price": 59.2,
+          "changePct": 0.32,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -177739,8 +177739,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】1271 晨暉生技 現價 $59.0 (-0.02%)，量 500 張",
-              "score": -1
+              "title": "🚀【興櫃】1271 晨暉生技 現價 $59.2 (+0.32%)，量 500 張",
+              "score": 1
             }
           ]
         },
@@ -177809,10 +177809,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 6.59,
-          "high": 6.73,
-          "low": 6.47,
-          "price": 6.6,
-          "changePct": 0.15,
+          "high": 6.45,
+          "low": 6.19,
+          "price": 6.32,
+          "changePct": -4.1,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -177823,8 +177823,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】1480 東盟開發 現價 $6.6 (+0.15%)，量 500 張",
-              "score": 1
+              "title": "🚀【興櫃】1480 東盟開發 現價 $6.32 (-4.1%)，量 500 張",
+              "score": -1
             }
           ]
         },
@@ -177921,10 +177921,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 12.08,
-          "high": 12.65,
-          "low": 12.15,
-          "price": 12.4,
-          "changePct": 2.65,
+          "high": 12.75,
+          "low": 12.25,
+          "price": 12.5,
+          "changePct": 3.48,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -177935,7 +177935,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】2255 凱銳光電 現價 $12.4 (+2.65%)，量 500 張",
+              "title": "🚀【興櫃】2255 凱銳光電 現價 $12.5 (+3.48%)，量 500 張",
               "score": 1
             }
           ]
@@ -177949,10 +177949,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 47.14,
-          "high": 47.58,
-          "low": 45.72,
-          "price": 46.65,
-          "changePct": -1.04,
+          "high": 48.91,
+          "low": 46.99,
+          "price": 47.95,
+          "changePct": 1.72,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -177963,8 +177963,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】2256 歐特明 現價 $46.65 (-1.04%)，量 500 張",
-              "score": -1
+              "title": "🚀【興櫃】2256 歐特明 現價 $47.95 (+1.72%)，量 500 張",
+              "score": 1
             }
           ]
         },
@@ -178005,10 +178005,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 17.35,
-          "high": 17.03,
-          "low": 16.37,
-          "price": 16.7,
-          "changePct": -3.75,
+          "high": 17.49,
+          "low": 16.81,
+          "price": 17.15,
+          "changePct": -1.15,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -178019,7 +178019,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】2741 老四川 現價 $16.7 (-3.75%)，量 500 張",
+              "title": "🚀【興櫃】2741 老四川 現價 $17.15 (-1.15%)，量 500 張",
               "score": -1
             }
           ]
@@ -178033,10 +178033,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 46.95,
-          "high": 47.94,
-          "low": 46.06,
-          "price": 47.0,
-          "changePct": 0.11,
+          "high": 48.14,
+          "low": 46.26,
+          "price": 47.2,
+          "changePct": 0.53,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -178047,7 +178047,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】2758 路易莎咖啡 現價 $47.0 (+0.11%)，量 500 張",
+              "title": "🚀【興櫃】2758 路易莎咖啡 現價 $47.2 (+0.53%)，量 500 張",
               "score": 1
             }
           ]
@@ -178109,6 +178109,34 @@
           ]
         },
         {
+          "id": "3097 拍檔",
+          "code": "3097",
+          "name": "拍檔",
+          "boardType": "EMERGING",
+          "isKY": false,
+          "sectorCat": "EMERGING_STAR",
+          "assetType": "STOCK",
+          "open": 21.45,
+          "high": 21.88,
+          "low": 21.02,
+          "price": 21.45,
+          "changePct": 0.0,
+          "volLots": 500,
+          "pe": 26.5,
+          "yield": 1.3,
+          "fairValue": 21.45,
+          "allowMarginShort": false,
+          "allowSBL": false,
+          "sblFeeRate": 9.5,
+          "haltReason": "興櫃無融券制度(無漲跌幅限制)",
+          "news": [
+            {
+              "title": "🚀【興櫃】3097 拍檔 現價 $21.45 (+0.0%)，量 500 張",
+              "score": 1
+            }
+          ]
+        },
+        {
           "id": "3117 年程",
           "code": "3117",
           "name": "年程",
@@ -178117,10 +178145,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 16.95,
-          "high": 16.93,
-          "low": 16.27,
-          "price": 16.6,
-          "changePct": -2.06,
+          "high": 17.65,
+          "low": 16.95,
+          "price": 17.3,
+          "changePct": 2.06,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -178131,8 +178159,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】3117 年程 現價 $16.6 (-2.06%)，量 500 張",
-              "score": -1
+              "title": "🚀【興櫃】3117 年程 現價 $17.3 (+2.06%)，量 500 張",
+              "score": 1
             }
           ]
         },
@@ -178145,10 +178173,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 11.11,
-          "high": 11.37,
-          "low": 10.93,
-          "price": 11.15,
-          "changePct": 0.36,
+          "high": 11.27,
+          "low": 10.83,
+          "price": 11.05,
+          "changePct": -0.54,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -178159,8 +178187,36 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】3184 微邦 現價 $11.15 (+0.36%)，量 500 張",
-              "score": 1
+              "title": "🚀【興櫃】3184 微邦 現價 $11.05 (-0.54%)，量 500 張",
+              "score": -1
+            }
+          ]
+        },
+        {
+          "id": "3194 圓方科技",
+          "code": "3194",
+          "name": "圓方科技",
+          "boardType": "EMERGING",
+          "isKY": false,
+          "sectorCat": "EMERGING_STAR",
+          "assetType": "STOCK",
+          "open": 26.68,
+          "high": 35.7,
+          "low": 34.3,
+          "price": 35.0,
+          "changePct": 31.18,
+          "volLots": 500,
+          "pe": 26.5,
+          "yield": 1.3,
+          "fairValue": 26.68,
+          "allowMarginShort": false,
+          "allowSBL": false,
+          "sblFeeRate": 9.5,
+          "haltReason": "興櫃無融券制度(無漲跌幅限制)",
+          "news": [
+            {
+              "title": "🚀【興櫃】3194 圓方科技 現價 $35.0 (+31.18%)，量 500 張",
+              "score": 2
             }
           ]
         },
@@ -178173,10 +178229,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 69.0,
-          "high": 67.32,
-          "low": 64.68,
-          "price": 66.0,
-          "changePct": -4.35,
+          "high": 70.38,
+          "low": 67.62,
+          "price": 69.0,
+          "changePct": 0.0,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -178187,8 +178243,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】3473 智通聯網 現價 $66.0 (-4.35%)，量 500 張",
-              "score": -1
+              "title": "🚀【興櫃】3473 智通聯網 現價 $69.0 (+0.0%)，量 500 張",
+              "score": 1
             }
           ]
         },
@@ -178201,10 +178257,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 38.16,
-          "high": 37.18,
-          "low": 35.72,
-          "price": 36.45,
-          "changePct": -4.48,
+          "high": 37.23,
+          "low": 35.77,
+          "price": 36.5,
+          "changePct": -4.35,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -178215,7 +178271,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】3585 聯致 現價 $36.45 (-4.48%)，量 500 張",
+              "title": "🚀【興櫃】3585 聯致 現價 $36.5 (-4.35%)，量 500 張",
               "score": -1
             }
           ]
@@ -178229,10 +178285,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 488.78,
-          "high": 464.1,
-          "low": 445.9,
-          "price": 455.0,
-          "changePct": -6.91,
+          "high": 474.3,
+          "low": 455.7,
+          "price": 465.0,
+          "changePct": -4.87,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -178243,7 +178299,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】3595 山太士 現價 $455.0 (-6.91%)，量 500 張",
+              "title": "🚀【興櫃】3595 山太士 現價 $465.0 (-4.87%)，量 500 張",
               "score": -1
             }
           ]
@@ -178285,10 +178341,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 121.83,
-          "high": 125.46,
-          "low": 120.54,
-          "price": 123.0,
-          "changePct": 0.96,
+          "high": 125.97,
+          "low": 121.03,
+          "price": 123.5,
+          "changePct": 1.37,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -178299,7 +178355,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】3633 云光 現價 $123.0 (+0.96%)，量 500 張",
+              "title": "🚀【興櫃】3633 云光 現價 $123.5 (+1.37%)，量 500 張",
               "score": 1
             }
           ]
@@ -178313,10 +178369,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 306.3,
-          "high": 301.92,
-          "low": 290.08,
-          "price": 296.0,
-          "changePct": -3.36,
+          "high": 307.02,
+          "low": 294.98,
+          "price": 301.0,
+          "changePct": -1.73,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -178327,7 +178383,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】3644 凌嘉科 現價 $296.0 (-3.36%)，量 500 張",
+              "title": "🚀【興櫃】3644 凌嘉科 現價 $301.0 (-1.73%)，量 500 張",
               "score": -1
             }
           ]
@@ -178341,10 +178397,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 38.7,
-          "high": 39.58,
-          "low": 38.02,
-          "price": 38.8,
-          "changePct": 0.26,
+          "high": 39.37,
+          "low": 37.83,
+          "price": 38.6,
+          "changePct": -0.26,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -178355,8 +178411,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】3678 聯享 現價 $38.8 (+0.26%)，量 500 張",
-              "score": 1
+              "title": "🚀【興櫃】3678 聯享 現價 $38.6 (-0.26%)，量 500 張",
+              "score": -1
             }
           ]
         },
@@ -178453,10 +178509,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 8.06,
-          "high": 8.32,
-          "low": 8.0,
-          "price": 8.16,
-          "changePct": 1.24,
+          "high": 8.26,
+          "low": 7.94,
+          "price": 8.1,
+          "changePct": 0.5,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -178467,7 +178523,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】4172 因華 現價 $8.16 (+1.24%)，量 500 張",
+              "title": "🚀【興櫃】4172 因華 現價 $8.1 (+0.5%)，量 500 張",
               "score": 1
             }
           ]
@@ -178537,10 +178593,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 7.08,
-          "high": 7.2,
-          "low": 6.92,
-          "price": 7.06,
-          "changePct": -0.28,
+          "high": 7.57,
+          "low": 7.27,
+          "price": 7.42,
+          "changePct": 4.8,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -178551,8 +178607,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】4197 暐世 現價 $7.06 (-0.28%)，量 500 張",
-              "score": -1
+              "title": "🚀【興櫃】4197 暐世 現價 $7.42 (+4.8%)，量 500 張",
+              "score": 1
             }
           ]
         },
@@ -178593,10 +178649,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 93.53,
-          "high": 94.15,
-          "low": 90.45,
-          "price": 92.3,
-          "changePct": -1.32,
+          "high": 91.6,
+          "low": 88.0,
+          "price": 89.8,
+          "changePct": -3.99,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -178607,7 +178663,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】4537 旭東 現價 $92.3 (-1.32%)，量 500 張",
+              "title": "🚀【興櫃】4537 旭東 現價 $89.8 (-3.99%)，量 500 張",
               "score": -1
             }
           ]
@@ -178649,10 +178705,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 6.95,
-          "high": 6.98,
-          "low": 6.7,
-          "price": 6.84,
-          "changePct": -1.58,
+          "high": 7.29,
+          "low": 7.01,
+          "price": 7.15,
+          "changePct": 2.88,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -178663,8 +178719,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】4559 久裕興 現價 $6.84 (-1.58%)，量 500 張",
-              "score": -1
+              "title": "🚀【興櫃】4559 久裕興 現價 $7.15 (+2.88%)，量 500 張",
+              "score": 1
             }
           ]
         },
@@ -178705,10 +178761,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 351.37,
-          "high": 336.6,
-          "low": 323.4,
-          "price": 330.0,
-          "changePct": -6.08,
+          "high": 333.54,
+          "low": 320.46,
+          "price": 327.0,
+          "changePct": -6.94,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -178719,7 +178775,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】4573 高明鐵 現價 $330.0 (-6.08%)，量 500 張",
+              "title": "🚀【興櫃】4573 高明鐵 現價 $327.0 (-6.94%)，量 500 張",
               "score": -1
             }
           ]
@@ -178789,10 +178845,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 33.75,
-          "high": 33.56,
-          "low": 32.24,
-          "price": 32.9,
-          "changePct": -2.52,
+          "high": 33.51,
+          "low": 32.19,
+          "price": 32.85,
+          "changePct": -2.67,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -178803,7 +178859,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】4589 碩陽電機 現價 $32.9 (-2.52%)，量 500 張",
+              "title": "🚀【興櫃】4589 碩陽電機 現價 $32.85 (-2.67%)，量 500 張",
               "score": -1
             }
           ]
@@ -178901,10 +178957,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 77.61,
-          "high": 79.87,
-          "low": 76.73,
-          "price": 78.3,
-          "changePct": 0.89,
+          "high": 79.56,
+          "low": 76.44,
+          "price": 78.0,
+          "changePct": 0.5,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -178915,7 +178971,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】4925 智微 現價 $78.3 (+0.89%)，量 500 張",
+              "title": "🚀【興櫃】4925 智微 現價 $78.0 (+0.5%)，量 500 張",
               "score": 1
             }
           ]
@@ -178929,10 +178985,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 27.35,
-          "high": 27.54,
-          "low": 26.46,
-          "price": 27.0,
-          "changePct": -1.28,
+          "high": 28.0,
+          "low": 26.9,
+          "price": 27.45,
+          "changePct": 0.37,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -178943,8 +178999,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】4980 佐臻 現價 $27.0 (-1.28%)，量 500 張",
-              "score": -1
+              "title": "🚀【興櫃】4980 佐臻 現價 $27.45 (+0.37%)，量 500 張",
+              "score": 1
             }
           ]
         },
@@ -179013,10 +179069,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 78.49,
-          "high": 75.48,
-          "low": 72.52,
-          "price": 74.0,
-          "changePct": -5.72,
+          "high": 75.68,
+          "low": 72.72,
+          "price": 74.2,
+          "changePct": -5.47,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -179027,7 +179083,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】5246 勵威 現價 $74.0 (-5.72%)，量 500 張",
+              "title": "🚀【興櫃】5246 勵威 現價 $74.2 (-5.47%)，量 500 張",
               "score": -1
             }
           ]
@@ -179153,10 +179209,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 11.18,
-          "high": 10.76,
-          "low": 10.34,
-          "price": 10.55,
-          "changePct": -5.64,
+          "high": 11.02,
+          "low": 10.58,
+          "price": 10.8,
+          "changePct": -3.4,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -179167,7 +179223,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】5271 紘通 現價 $10.55 (-5.64%)，量 500 張",
+              "title": "🚀【興櫃】5271 紘通 現價 $10.8 (-3.4%)，量 500 張",
               "score": -1
             }
           ]
@@ -179181,10 +179237,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 41.86,
-          "high": 40.85,
-          "low": 39.25,
-          "price": 40.05,
-          "changePct": -4.32,
+          "high": 40.9,
+          "low": 39.3,
+          "price": 40.1,
+          "changePct": -4.2,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -179195,7 +179251,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】5297 廣化 現價 $40.05 (-4.32%)，量 500 張",
+              "title": "🚀【興櫃】5297 廣化 現價 $40.1 (-4.2%)，量 500 張",
               "score": -1
             }
           ]
@@ -179209,10 +179265,10 @@
           "sectorCat": "FINANCE_BOND",
           "assetType": "STOCK",
           "open": 13.03,
-          "high": 13.26,
-          "low": 12.74,
-          "price": 13.0,
-          "changePct": -0.23,
+          "high": 13.46,
+          "low": 12.94,
+          "price": 13.2,
+          "changePct": 1.3,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -179223,8 +179279,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】5859 遠壽 現價 $13.0 (-0.23%)，量 500 張",
-              "score": -1
+              "title": "🚀【興櫃】5859 遠壽 現價 $13.2 (+1.3%)，量 500 張",
+              "score": 1
             }
           ]
         },
@@ -179237,10 +179293,10 @@
           "sectorCat": "FINANCE_BOND",
           "assetType": "STOCK",
           "open": 11.1,
-          "high": 11.32,
-          "low": 10.88,
-          "price": 11.1,
-          "changePct": 0.0,
+          "high": 11.42,
+          "low": 10.98,
+          "price": 11.2,
+          "changePct": 0.9,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -179251,7 +179307,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】5863 瑞興銀 現價 $11.1 (+0.0%)，量 500 張",
+              "title": "🚀【興櫃】5863 瑞興銀 現價 $11.2 (+0.9%)，量 500 張",
               "score": 1
             }
           ]
@@ -179321,10 +179377,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 15.23,
-          "high": 14.94,
-          "low": 14.36,
-          "price": 14.65,
-          "changePct": -3.81,
+          "high": 14.99,
+          "low": 14.41,
+          "price": 14.7,
+          "changePct": -3.48,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -179335,7 +179391,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6407 相互 現價 $14.65 (-3.81%)，量 500 張",
+              "title": "🚀【興櫃】6407 相互 現價 $14.7 (-3.48%)，量 500 張",
               "score": -1
             }
           ]
@@ -179377,10 +179433,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 9.68,
-          "high": 9.42,
-          "low": 9.06,
-          "price": 9.24,
-          "changePct": -4.55,
+          "high": 9.59,
+          "low": 9.21,
+          "price": 9.4,
+          "changePct": -2.89,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -179391,7 +179447,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6434 達輝光電 現價 $9.24 (-4.55%)，量 500 張",
+              "title": "🚀【興櫃】6434 達輝光電 現價 $9.4 (-2.89%)，量 500 張",
               "score": -1
             }
           ]
@@ -179433,10 +179489,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 69.73,
-          "high": 66.3,
-          "low": 63.7,
-          "price": 65.0,
-          "changePct": -6.78,
+          "high": 64.26,
+          "low": 61.74,
+          "price": 63.0,
+          "changePct": -9.65,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -179447,7 +179503,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6475 智賦科 現價 $65.0 (-6.78%)，量 500 張",
+              "title": "🚀【興櫃】6475 智賦科 現價 $63.0 (-9.65%)，量 500 張",
               "score": -1
             }
           ]
@@ -179461,10 +179517,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 13.01,
-          "high": 13.01,
-          "low": 12.49,
-          "price": 12.75,
-          "changePct": -2.0,
+          "high": 13.31,
+          "low": 12.79,
+          "price": 13.05,
+          "changePct": 0.31,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -179475,8 +179531,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6483 原創生醫 現價 $12.75 (-2.0%)，量 500 張",
-              "score": -1
+              "title": "🚀【興櫃】6483 原創生醫 現價 $13.05 (+0.31%)，量 500 張",
+              "score": 1
             }
           ]
         },
@@ -179601,10 +179657,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 11.88,
-          "high": 12.24,
-          "low": 11.76,
-          "price": 12.0,
-          "changePct": 1.01,
+          "high": 12.19,
+          "low": 11.71,
+          "price": 11.95,
+          "changePct": 0.59,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -179615,7 +179671,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6559 研晶 現價 $12.0 (+1.01%)，量 500 張",
+              "title": "🚀【興櫃】6559 研晶 現價 $11.95 (+0.59%)，量 500 張",
               "score": 1
             }
           ]
@@ -179685,10 +179741,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 24.06,
-          "high": 25.65,
-          "low": 24.65,
-          "price": 25.15,
-          "changePct": 4.53,
+          "high": 27.85,
+          "low": 26.75,
+          "price": 27.3,
+          "changePct": 13.47,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -179699,8 +179755,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6565 物聯 現價 $25.15 (+4.53%)，量 500 張",
-              "score": 1
+              "title": "🚀【興櫃】6565 物聯 現價 $27.3 (+13.47%)，量 500 張",
+              "score": 2
             }
           ]
         },
@@ -179713,10 +179769,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 4.93,
-          "high": 5.34,
-          "low": 5.14,
-          "price": 5.24,
-          "changePct": 6.29,
+          "high": 5.09,
+          "low": 4.89,
+          "price": 4.99,
+          "changePct": 1.22,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -179727,8 +179783,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6572 博錸 現價 $5.24 (+6.29%)，量 500 張",
-              "score": 2
+              "title": "🚀【興櫃】6572 博錸 現價 $4.99 (+1.22%)，量 500 張",
+              "score": 1
             }
           ]
         },
@@ -179741,10 +179797,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 10.23,
-          "high": 10.51,
-          "low": 10.09,
-          "price": 10.3,
-          "changePct": 0.68,
+          "high": 10.71,
+          "low": 10.29,
+          "price": 10.5,
+          "changePct": 2.64,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -179755,7 +179811,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6580 台睿 現價 $10.3 (+0.68%)，量 500 張",
+              "title": "🚀【興櫃】6580 台睿 現價 $10.5 (+2.64%)，量 500 張",
               "score": 1
             }
           ]
@@ -179769,10 +179825,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 74.23,
-          "high": 73.54,
-          "low": 70.66,
-          "price": 72.1,
-          "changePct": -2.87,
+          "high": 73.95,
+          "low": 71.05,
+          "price": 72.5,
+          "changePct": -2.33,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -179783,7 +179839,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6586 醣基 現價 $72.1 (-2.87%)，量 500 張",
+              "title": "🚀【興櫃】6586 醣基 現價 $72.5 (-2.33%)，量 500 張",
               "score": -1
             }
           ]
@@ -179853,10 +179909,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 15.28,
-          "high": 15.25,
-          "low": 14.65,
-          "price": 14.95,
-          "changePct": -2.16,
+          "high": 15.2,
+          "low": 14.6,
+          "price": 14.9,
+          "changePct": -2.49,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -179867,7 +179923,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6610 安成生技 現價 $14.95 (-2.16%)，量 500 張",
+              "title": "🚀【興櫃】6610 安成生技 現價 $14.9 (-2.49%)，量 500 張",
               "score": -1
             }
           ]
@@ -179937,10 +179993,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 62.18,
-          "high": 63.24,
-          "low": 60.76,
-          "price": 62.0,
-          "changePct": -0.29,
+          "high": 64.46,
+          "low": 61.94,
+          "price": 63.2,
+          "changePct": 1.64,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -179951,8 +180007,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6623 施吉生技 現價 $62.0 (-0.29%)，量 500 張",
-              "score": -1
+              "title": "🚀【興櫃】6623 施吉生技 現價 $63.2 (+1.64%)，量 500 張",
+              "score": 1
             }
           ]
         },
@@ -179965,10 +180021,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 59.54,
-          "high": 51.0,
-          "low": 49.0,
-          "price": 50.0,
-          "changePct": -16.02,
+          "high": 48.45,
+          "low": 46.55,
+          "price": 47.5,
+          "changePct": -20.22,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -179979,7 +180035,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6634 欣耀 現價 $50.0 (-16.02%)，量 500 張",
+              "title": "🚀【興櫃】6634 欣耀 現價 $47.5 (-20.22%)，量 500 張",
               "score": -1
             }
           ]
@@ -180049,10 +180105,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 9.07,
-          "high": 8.67,
-          "low": 8.33,
-          "price": 8.5,
-          "changePct": -6.28,
+          "high": 8.36,
+          "low": 8.04,
+          "price": 8.2,
+          "changePct": -9.59,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -180063,7 +180119,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6660 厚美德 現價 $8.5 (-6.28%)，量 500 張",
+              "title": "🚀【興櫃】6660 厚美德 現價 $8.2 (-9.59%)，量 500 張",
               "score": -1
             }
           ]
@@ -180105,10 +180161,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 9.88,
-          "high": 9.58,
-          "low": 9.2,
-          "price": 9.39,
-          "changePct": -4.96,
+          "high": 10.14,
+          "low": 9.74,
+          "price": 9.94,
+          "changePct": 0.61,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -180119,8 +180175,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6673 和詮 現價 $9.39 (-4.96%)，量 500 張",
-              "score": -1
+              "title": "🚀【興櫃】6673 和詮 現價 $9.94 (+0.61%)，量 500 張",
+              "score": 1
             }
           ]
         },
@@ -180161,10 +180217,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 18.68,
-          "high": 19.53,
-          "low": 18.77,
-          "price": 19.15,
-          "changePct": 2.52,
+          "high": 18.92,
+          "low": 18.18,
+          "price": 18.55,
+          "changePct": -0.7,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -180175,8 +180231,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6677 瑩碩生技 現價 $19.15 (+2.52%)，量 500 張",
-              "score": 1
+              "title": "🚀【興櫃】6677 瑩碩生技 現價 $18.55 (-0.7%)，量 500 張",
+              "score": -1
             }
           ]
         },
@@ -180217,10 +180273,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 112.36,
-          "high": 116.28,
-          "low": 111.72,
-          "price": 114.0,
-          "changePct": 1.46,
+          "high": 115.77,
+          "low": 111.23,
+          "price": 113.5,
+          "changePct": 1.01,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -180231,7 +180287,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6696 仁新* 現價 $114.0 (+1.46%)，量 500 張",
+              "title": "🚀【興櫃】6696 仁新* 現價 $113.5 (+1.01%)，量 500 張",
               "score": 1
             }
           ]
@@ -180245,10 +180301,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 17.01,
-          "high": 17.34,
-          "low": 16.66,
-          "price": 17.0,
-          "changePct": -0.06,
+          "high": 17.39,
+          "low": 16.71,
+          "price": 17.05,
+          "changePct": 0.24,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -180259,8 +180315,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6704 國璽幹細胞 現價 $17.0 (-0.06%)，量 500 張",
-              "score": -1
+              "title": "🚀【興櫃】6704 國璽幹細胞 現價 $17.05 (+0.24%)，量 500 張",
+              "score": 1
             }
           ]
         },
@@ -180329,10 +180385,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 23.9,
-          "high": 25.19,
-          "low": 24.21,
-          "price": 24.7,
-          "changePct": 3.35,
+          "high": 24.58,
+          "low": 23.62,
+          "price": 24.1,
+          "changePct": 0.84,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -180343,7 +180399,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6709 昱厚生技 現價 $24.7 (+3.35%)，量 500 張",
+              "title": "🚀【興櫃】6709 昱厚生技 現價 $24.1 (+0.84%)，量 500 張",
               "score": 1
             }
           ]
@@ -180385,10 +180441,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 42.27,
-          "high": 43.25,
-          "low": 41.55,
-          "price": 42.4,
-          "changePct": 0.31,
+          "high": 42.84,
+          "low": 41.16,
+          "price": 42.0,
+          "changePct": -0.64,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -180399,8 +180455,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6729 機光科技 現價 $42.4 (+0.31%)，量 500 張",
-              "score": 1
+              "title": "🚀【興櫃】6729 機光科技 現價 $42.0 (-0.64%)，量 500 張",
+              "score": -1
             }
           ]
         },
@@ -180413,10 +180469,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 4.79,
-          "high": 4.88,
-          "low": 4.68,
-          "price": 4.78,
-          "changePct": -0.21,
+          "high": 4.9,
+          "low": 4.7,
+          "price": 4.8,
+          "changePct": 0.21,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -180427,8 +180483,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6734 安盛生 現價 $4.78 (-0.21%)，量 500 張",
-              "score": -1
+              "title": "🚀【興櫃】6734 安盛生 現價 $4.8 (+0.21%)，量 500 張",
+              "score": 1
             }
           ]
         },
@@ -180441,10 +180497,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 24.34,
-          "high": 24.89,
-          "low": 23.91,
-          "price": 24.4,
-          "changePct": 0.25,
+          "high": 24.02,
+          "low": 23.08,
+          "price": 23.55,
+          "changePct": -3.25,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -180455,8 +180511,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6737 秀育 現價 $24.4 (+0.25%)，量 500 張",
-              "score": 1
+              "title": "🚀【興櫃】6737 秀育 現價 $23.55 (-3.25%)，量 500 張",
+              "score": -1
             }
           ]
         },
@@ -180469,10 +180525,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 73.54,
-          "high": 75.48,
-          "low": 72.52,
-          "price": 74.0,
-          "changePct": 0.63,
+          "high": 75.28,
+          "low": 72.32,
+          "price": 73.8,
+          "changePct": 0.35,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -180483,7 +180539,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6738 鼎恒 現價 $74.0 (+0.63%)，量 500 張",
+              "title": "🚀【興櫃】6738 鼎恒 現價 $73.8 (+0.35%)，量 500 張",
               "score": 1
             }
           ]
@@ -180525,10 +180581,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 183.49,
-          "high": 210.12,
-          "low": 201.88,
-          "price": 206.0,
-          "changePct": 12.27,
+          "high": 204.51,
+          "low": 196.49,
+          "price": 200.5,
+          "changePct": 9.27,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -180539,7 +180595,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6748 亞果生醫 現價 $206.0 (+12.27%)，量 500 張",
+              "title": "🚀【興櫃】6748 亞果生醫 現價 $200.5 (+9.27%)，量 500 張",
               "score": 2
             }
           ]
@@ -180553,10 +180609,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 50.3,
-          "high": 50.59,
-          "low": 48.61,
-          "price": 49.6,
-          "changePct": -1.39,
+          "high": 51.2,
+          "low": 49.2,
+          "price": 50.2,
+          "changePct": -0.2,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -180567,7 +180623,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6750 泰創工程 現價 $49.6 (-1.39%)，量 500 張",
+              "title": "🚀【興櫃】6750 泰創工程 現價 $50.2 (-0.2%)，量 500 張",
               "score": -1
             }
           ]
@@ -180596,6 +180652,34 @@
           "news": [
             {
               "title": "🚀【興櫃】6755 連鋐科技 現價 $8.0 (+4.58%)，量 500 張",
+              "score": 1
+            }
+          ]
+        },
+        {
+          "id": "6758 冠亞",
+          "code": "6758",
+          "name": "冠亞",
+          "boardType": "EMERGING",
+          "isKY": false,
+          "sectorCat": "EMERGING_STAR",
+          "assetType": "STOCK",
+          "open": 30.15,
+          "high": 30.75,
+          "low": 29.55,
+          "price": 30.15,
+          "changePct": 0.0,
+          "volLots": 500,
+          "pe": 26.5,
+          "yield": 1.3,
+          "fairValue": 30.15,
+          "allowMarginShort": false,
+          "allowSBL": false,
+          "sblFeeRate": 9.5,
+          "haltReason": "興櫃無融券制度(無漲跌幅限制)",
+          "news": [
+            {
+              "title": "🚀【興櫃】6758 冠亞 現價 $30.15 (+0.0%)，量 500 張",
               "score": 1
             }
           ]
@@ -180637,10 +180721,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 31.03,
-          "high": 30.4,
-          "low": 29.2,
-          "price": 29.8,
-          "changePct": -3.96,
+          "high": 31.72,
+          "low": 30.48,
+          "price": 31.1,
+          "changePct": 0.23,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -180651,8 +180735,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6780 學習王 現價 $29.8 (-3.96%)，量 500 張",
-              "score": -1
+              "title": "🚀【興櫃】6780 學習王 現價 $31.1 (+0.23%)，量 500 張",
+              "score": 1
             }
           ]
         },
@@ -180693,10 +180777,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 37.69,
-          "high": 39.22,
-          "low": 37.68,
-          "price": 38.45,
-          "changePct": 2.02,
+          "high": 43.81,
+          "low": 42.09,
+          "price": 42.95,
+          "changePct": 13.96,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -180707,8 +180791,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6786 芯測 現價 $38.45 (+2.02%)，量 500 張",
-              "score": 1
+              "title": "🚀【興櫃】6786 芯測 現價 $42.95 (+13.96%)，量 500 張",
+              "score": 2
             }
           ]
         },
@@ -180749,10 +180833,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 5.25,
-          "high": 5.1,
-          "low": 4.9,
-          "price": 5.0,
-          "changePct": -4.76,
+          "high": 5.2,
+          "low": 5.0,
+          "price": 5.1,
+          "changePct": -2.86,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -180763,7 +180847,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6793 天力離岸 現價 $5.0 (-4.76%)，量 500 張",
+              "title": "🚀【興櫃】6793 天力離岸 現價 $5.1 (-2.86%)，量 500 張",
               "score": -1
             }
           ]
@@ -180777,10 +180861,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 9.13,
-          "high": 9.37,
-          "low": 9.01,
-          "price": 9.19,
-          "changePct": 0.66,
+          "high": 9.28,
+          "low": 8.92,
+          "price": 9.1,
+          "changePct": -0.33,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -180791,8 +180875,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6797 圓點奈米 現價 $9.19 (+0.66%)，量 500 張",
-              "score": 1
+              "title": "🚀【興櫃】6797 圓點奈米 現價 $9.1 (-0.33%)，量 500 張",
+              "score": -1
             }
           ]
         },
@@ -180833,10 +180917,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 21.78,
-          "high": 22.85,
-          "low": 21.95,
-          "price": 22.4,
-          "changePct": 2.85,
+          "high": 22.54,
+          "low": 21.66,
+          "price": 22.1,
+          "changePct": 1.47,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -180847,7 +180931,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6808 三鼎生技 現價 $22.4 (+2.85%)，量 500 張",
+              "title": "🚀【興櫃】6808 三鼎生技 現價 $22.1 (+1.47%)，量 500 張",
               "score": 1
             }
           ]
@@ -180917,10 +181001,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 23.56,
-          "high": 23.66,
-          "low": 22.74,
-          "price": 23.2,
-          "changePct": -1.53,
+          "high": 23.77,
+          "low": 22.83,
+          "price": 23.3,
+          "changePct": -1.1,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -180931,7 +181015,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6814 路迦生醫 現價 $23.2 (-1.53%)，量 500 張",
+              "title": "🚀【興櫃】6814 路迦生醫 現價 $23.3 (-1.1%)，量 500 張",
               "score": -1
             }
           ]
@@ -180945,10 +181029,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 20.03,
-          "high": 20.55,
-          "low": 19.75,
-          "price": 20.15,
-          "changePct": 0.6,
+          "high": 21.06,
+          "low": 20.24,
+          "price": 20.65,
+          "changePct": 3.1,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -180959,7 +181043,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6815 晶鑽生醫 現價 $20.15 (+0.6%)，量 500 張",
+              "title": "🚀【興櫃】6815 晶鑽生醫 現價 $20.65 (+3.1%)，量 500 張",
               "score": 1
             }
           ]
@@ -180973,10 +181057,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 50.91,
-          "high": 56.2,
-          "low": 54.0,
-          "price": 55.1,
-          "changePct": 8.23,
+          "high": 58.14,
+          "low": 55.86,
+          "price": 57.0,
+          "changePct": 11.96,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -180987,7 +181071,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6816 捷智商訊 現價 $55.1 (+8.23%)，量 500 張",
+              "title": "🚀【興櫃】6816 捷智商訊 現價 $57.0 (+11.96%)，量 500 張",
               "score": 2
             }
           ]
@@ -181001,10 +181085,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 32.09,
-          "high": 33.61,
-          "low": 32.29,
-          "price": 32.95,
-          "changePct": 2.68,
+          "high": 34.83,
+          "low": 33.47,
+          "price": 34.15,
+          "changePct": 6.42,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -181015,8 +181099,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6817 溫士頓 現價 $32.95 (+2.68%)，量 500 張",
-              "score": 1
+              "title": "🚀【興櫃】6817 溫士頓 現價 $34.15 (+6.42%)，量 500 張",
+              "score": 2
             }
           ]
         },
@@ -181085,10 +181169,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 166.37,
-          "high": 163.2,
-          "low": 156.8,
-          "price": 160.0,
-          "changePct": -3.83,
+          "high": 163.71,
+          "low": 157.29,
+          "price": 160.5,
+          "changePct": -3.53,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -181099,7 +181183,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6820 連訊 現價 $160.0 (-3.83%)，量 500 張",
+              "title": "🚀【興櫃】6820 連訊 現價 $160.5 (-3.53%)，量 500 張",
               "score": -1
             }
           ]
@@ -181113,10 +181197,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 302.21,
-          "high": 306.0,
-          "low": 294.0,
-          "price": 300.0,
-          "changePct": -0.73,
+          "high": 308.55,
+          "low": 296.45,
+          "price": 302.5,
+          "changePct": 0.1,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -181127,8 +181211,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6826 和淞 現價 $300.0 (-0.73%)，量 500 張",
-              "score": -1
+              "title": "🚀【興櫃】6826 和淞 現價 $302.5 (+0.1%)，量 500 張",
+              "score": 1
             }
           ]
         },
@@ -181141,10 +181225,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 27.19,
-          "high": 27.54,
-          "low": 26.46,
-          "price": 27.0,
-          "changePct": -0.7,
+          "high": 27.64,
+          "low": 26.56,
+          "price": 27.1,
+          "changePct": -0.33,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -181155,7 +181239,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6827 巨生醫 現價 $27.0 (-0.7%)，量 500 張",
+              "title": "🚀【興櫃】6827 巨生醫 現價 $27.1 (-0.33%)，量 500 張",
               "score": -1
             }
           ]
@@ -181169,10 +181253,10 @@
           "sectorCat": "FINANCE_BOND",
           "assetType": "STOCK",
           "open": 54.4,
-          "high": 55.59,
-          "low": 53.41,
-          "price": 54.5,
-          "changePct": 0.18,
+          "high": 56.1,
+          "low": 53.9,
+          "price": 55.0,
+          "changePct": 1.1,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -181183,7 +181267,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6832 金鼎科 現價 $54.5 (+0.18%)，量 500 張",
+              "title": "🚀【興櫃】6832 金鼎科 現價 $55.0 (+1.1%)，量 500 張",
               "score": 1
             }
           ]
@@ -181197,10 +181281,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 16.81,
-          "high": 18.51,
-          "low": 17.79,
-          "price": 18.15,
-          "changePct": 7.97,
+          "high": 18.62,
+          "low": 17.88,
+          "price": 18.25,
+          "changePct": 8.57,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -181211,7 +181295,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6833 太康精密 現價 $18.15 (+7.97%)，量 500 張",
+              "title": "🚀【興櫃】6833 太康精密 現價 $18.25 (+8.57%)，量 500 張",
               "score": 2
             }
           ]
@@ -181225,10 +181309,10 @@
           "sectorCat": "POWER_GREEN",
           "assetType": "STOCK",
           "open": 11.72,
-          "high": 11.98,
-          "low": 11.52,
-          "price": 11.75,
-          "changePct": 0.26,
+          "high": 12.09,
+          "low": 11.61,
+          "price": 11.85,
+          "changePct": 1.11,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -181239,7 +181323,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6839 開陽能源 現價 $11.75 (+0.26%)，量 500 張",
+              "title": "🚀【興櫃】6839 開陽能源 現價 $11.85 (+1.11%)，量 500 張",
               "score": 1
             }
           ]
@@ -181253,10 +181337,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 59.84,
-          "high": 68.24,
-          "low": 65.56,
-          "price": 66.9,
-          "changePct": 11.8,
+          "high": 75.79,
+          "low": 72.81,
+          "price": 74.3,
+          "changePct": 24.16,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -181267,7 +181351,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6842 瑞宇 現價 $66.9 (+11.8%)，量 500 張",
+              "title": "🚀【興櫃】6842 瑞宇 現價 $74.3 (+24.16%)，量 500 張",
               "score": 2
             }
           ]
@@ -181281,10 +181365,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 59.56,
-          "high": 62.53,
-          "low": 60.07,
-          "price": 61.3,
-          "changePct": 2.92,
+          "high": 62.42,
+          "low": 59.98,
+          "price": 61.2,
+          "changePct": 2.75,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -181295,7 +181379,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6847 普瑞博 現價 $61.3 (+2.92%)，量 500 張",
+              "title": "🚀【興櫃】6847 普瑞博 現價 $61.2 (+2.75%)，量 500 張",
               "score": 1
             }
           ]
@@ -181309,10 +181393,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 19.4,
-          "high": 19.58,
-          "low": 18.82,
-          "price": 19.2,
-          "changePct": -1.03,
+          "high": 19.74,
+          "low": 18.96,
+          "price": 19.35,
+          "changePct": -0.26,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -181323,7 +181407,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6848 拉法醫 現價 $19.2 (-1.03%)，量 500 張",
+              "title": "🚀【興櫃】6848 拉法醫 現價 $19.35 (-0.26%)，量 500 張",
               "score": -1
             }
           ]
@@ -181337,10 +181421,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 116.48,
-          "high": 114.24,
-          "low": 109.76,
-          "price": 112.0,
-          "changePct": -3.85,
+          "high": 116.79,
+          "low": 112.21,
+          "price": 114.5,
+          "changePct": -1.7,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -181351,7 +181435,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6849 奇鼎科技 現價 $112.0 (-3.85%)，量 500 張",
+              "title": "🚀【興櫃】6849 奇鼎科技 現價 $114.5 (-1.7%)，量 500 張",
               "score": -1
             }
           ]
@@ -181365,10 +181449,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 27.39,
-          "high": 29.78,
-          "low": 28.62,
-          "price": 29.2,
-          "changePct": 6.61,
+          "high": 30.09,
+          "low": 28.91,
+          "price": 29.5,
+          "changePct": 7.7,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -181379,7 +181463,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6850 光鼎生技 現價 $29.2 (+6.61%)，量 500 張",
+              "title": "🚀【興櫃】6850 光鼎生技 現價 $29.5 (+7.7%)，量 500 張",
               "score": 2
             }
           ]
@@ -181421,10 +181505,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 38.18,
-          "high": 39.37,
-          "low": 37.83,
-          "price": 38.6,
-          "changePct": 1.1,
+          "high": 38.71,
+          "low": 37.19,
+          "price": 37.95,
+          "changePct": -0.6,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -181435,8 +181519,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6864 元樟生技 現價 $38.6 (+1.1%)，量 500 張",
-              "score": 1
+              "title": "🚀【興櫃】6864 元樟生技 現價 $37.95 (-0.6%)，量 500 張",
+              "score": -1
             }
           ]
         },
@@ -181477,10 +181561,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 27.32,
-          "high": 30.45,
-          "low": 29.25,
-          "price": 29.85,
-          "changePct": 9.26,
+          "high": 30.55,
+          "low": 29.35,
+          "price": 29.95,
+          "changePct": 9.63,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -181491,7 +181575,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6868 采威國際 現價 $29.85 (+9.26%)，量 500 張",
+              "title": "🚀【興櫃】6868 采威國際 現價 $29.95 (+9.63%)，量 500 張",
               "score": 2
             }
           ]
@@ -181645,10 +181729,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 28.25,
-          "high": 28.92,
-          "low": 27.78,
-          "price": 28.35,
-          "changePct": 0.35,
+          "high": 28.82,
+          "low": 27.68,
+          "price": 28.25,
+          "changePct": 0.0,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -181659,7 +181743,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6891 樂迦再生 現價 $28.35 (+0.35%)，量 500 張",
+              "title": "🚀【興櫃】6891 樂迦再生 現價 $28.25 (+0.0%)，量 500 張",
               "score": 1
             }
           ]
@@ -181673,10 +181757,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 31.71,
-          "high": 34.17,
-          "low": 32.83,
-          "price": 33.5,
-          "changePct": 5.64,
+          "high": 34.27,
+          "low": 32.93,
+          "price": 33.6,
+          "changePct": 5.96,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -181687,7 +181771,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6892 台寶生醫 現價 $33.5 (+5.64%)，量 500 張",
+              "title": "🚀【興櫃】6892 台寶生醫 現價 $33.6 (+5.96%)，量 500 張",
               "score": 2
             }
           ]
@@ -181785,10 +181869,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 30.4,
-          "high": 29.38,
-          "low": 28.22,
-          "price": 28.8,
-          "changePct": -5.26,
+          "high": 30.45,
+          "low": 29.25,
+          "price": 29.85,
+          "changePct": -1.81,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -181799,7 +181883,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6917 竟天 現價 $28.8 (-5.26%)，量 500 張",
+              "title": "🚀【興櫃】6917 竟天 現價 $29.85 (-1.81%)，量 500 張",
               "score": -1
             }
           ]
@@ -181813,10 +181897,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 58.59,
-          "high": 55.08,
-          "low": 52.92,
-          "price": 54.0,
-          "changePct": -7.83,
+          "high": 55.39,
+          "low": 53.21,
+          "price": 54.3,
+          "changePct": -7.32,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -181827,7 +181911,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6920 恆勁科技 現價 $54.0 (-7.83%)，量 500 張",
+              "title": "🚀【興櫃】6920 恆勁科技 現價 $54.3 (-7.32%)，量 500 張",
               "score": -1
             }
           ]
@@ -181897,10 +181981,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 26.82,
-          "high": 26.21,
-          "low": 25.19,
-          "price": 25.7,
-          "changePct": -4.18,
+          "high": 26.93,
+          "low": 25.87,
+          "price": 26.4,
+          "changePct": -1.57,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -181911,7 +181995,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6930 盛新 現價 $25.7 (-4.18%)，量 500 張",
+              "title": "🚀【興櫃】6930 盛新 現價 $26.4 (-1.57%)，量 500 張",
               "score": -1
             }
           ]
@@ -181981,10 +182065,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 18.2,
-          "high": 17.03,
-          "low": 16.37,
-          "price": 16.7,
-          "changePct": -8.24,
+          "high": 17.54,
+          "low": 16.86,
+          "price": 17.2,
+          "changePct": -5.49,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -181995,7 +182079,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6939 啟弘生技 現價 $16.7 (-8.24%)，量 500 張",
+              "title": "🚀【興櫃】6939 啟弘生技 現價 $17.2 (-5.49%)，量 500 張",
               "score": -1
             }
           ]
@@ -182069,10 +182153,10 @@
           "sectorCat": "KY_GLOBAL",
           "assetType": "STOCK",
           "open": 20.67,
-          "high": 20.86,
-          "low": 20.04,
-          "price": 20.45,
-          "changePct": -1.06,
+          "high": 21.06,
+          "low": 20.24,
+          "price": 20.65,
+          "changePct": -0.1,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -182083,7 +182167,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6950 科科科技-KY 現價 $20.45 (-1.06%)，量 500 張",
+              "title": "🚀【興櫃】6950 科科科技-KY 現價 $20.65 (-0.1%)，量 500 張",
               "score": -1
             }
           ]
@@ -182097,10 +182181,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 94.03,
-          "high": 91.6,
-          "low": 88.0,
-          "price": 89.8,
-          "changePct": -4.5,
+          "high": 92.11,
+          "low": 88.49,
+          "price": 90.3,
+          "changePct": -3.97,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -182111,7 +182195,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6959 兆捷科技 現價 $89.8 (-4.5%)，量 500 張",
+              "title": "🚀【興櫃】6959 兆捷科技 現價 $90.3 (-3.97%)，量 500 張",
               "score": -1
             }
           ]
@@ -182125,10 +182209,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 16.8,
-          "high": 16.68,
-          "low": 16.02,
-          "price": 16.35,
-          "changePct": -2.68,
+          "high": 17.03,
+          "low": 16.37,
+          "price": 16.7,
+          "changePct": -0.6,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -182139,7 +182223,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6972 博瑞達應材 現價 $16.35 (-2.68%)，量 500 張",
+              "title": "🚀【興櫃】6972 博瑞達應材 現價 $16.7 (-0.6%)，量 500 張",
               "score": -1
             }
           ]
@@ -182153,10 +182237,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 55.87,
-          "high": 58.24,
-          "low": 55.96,
-          "price": 57.1,
-          "changePct": 2.2,
+          "high": 58.96,
+          "low": 56.64,
+          "price": 57.8,
+          "changePct": 3.45,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -182167,7 +182251,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6973 永立榮 現價 $57.1 (+2.2%)，量 500 張",
+              "title": "🚀【興櫃】6973 永立榮 現價 $57.8 (+3.45%)，量 500 張",
               "score": 1
             }
           ]
@@ -182181,10 +182265,10 @@
           "sectorCat": "KY_GLOBAL",
           "assetType": "STOCK",
           "open": 8.02,
-          "high": 8.11,
-          "low": 7.79,
-          "price": 7.95,
-          "changePct": -0.87,
+          "high": 8.05,
+          "low": 7.73,
+          "price": 7.89,
+          "changePct": -1.62,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -182195,7 +182279,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6976 育世博-KY 現價 $7.95 (-0.87%)，量 500 張",
+              "title": "🚀【興櫃】6976 育世博-KY 現價 $7.89 (-1.62%)，量 500 張",
               "score": -1
             }
           ]
@@ -182265,10 +182349,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 107.48,
-          "high": 108.63,
-          "low": 104.37,
-          "price": 106.5,
-          "changePct": -0.91,
+          "high": 106.59,
+          "low": 102.41,
+          "price": 104.5,
+          "changePct": -2.77,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -182279,7 +182363,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6980 鐳洋科技 現價 $106.5 (-0.91%)，量 500 張",
+              "title": "🚀【興櫃】6980 鐳洋科技 現價 $104.5 (-2.77%)，量 500 張",
               "score": -1
             }
           ]
@@ -182321,10 +182405,10 @@
           "sectorCat": "POWER_GREEN",
           "assetType": "STOCK",
           "open": 19.57,
-          "high": 19.84,
-          "low": 19.06,
-          "price": 19.45,
-          "changePct": -0.61,
+          "high": 19.89,
+          "low": 19.11,
+          "price": 19.5,
+          "changePct": -0.36,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -182335,7 +182419,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6987 寶晶能源* 現價 $19.45 (-0.61%)，量 500 張",
+              "title": "🚀【興櫃】6987 寶晶能源* 現價 $19.5 (-0.36%)，量 500 張",
               "score": -1
             }
           ]
@@ -182349,10 +182433,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 64.06,
-          "high": 61.71,
-          "low": 59.29,
-          "price": 60.5,
-          "changePct": -5.56,
+          "high": 63.14,
+          "low": 60.66,
+          "price": 61.9,
+          "changePct": -3.37,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -182363,7 +182447,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】6990 華鉬 現價 $60.5 (-5.56%)，量 500 張",
+              "title": "🚀【興櫃】6990 華鉬 現價 $61.9 (-3.37%)，量 500 張",
               "score": -1
             }
           ]
@@ -182489,10 +182573,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 39.16,
-          "high": 37.99,
-          "low": 36.51,
-          "price": 37.25,
-          "changePct": -4.88,
+          "high": 37.89,
+          "low": 36.41,
+          "price": 37.15,
+          "changePct": -5.13,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -182503,7 +182587,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7419 達勝 現價 $37.25 (-4.88%)，量 500 張",
+              "title": "🚀【興櫃】7419 達勝 現價 $37.15 (-5.13%)，量 500 張",
               "score": -1
             }
           ]
@@ -182545,10 +182629,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 47.17,
-          "high": 54.37,
-          "low": 52.23,
-          "price": 53.3,
-          "changePct": 13.0,
+          "high": 54.77,
+          "low": 52.63,
+          "price": 53.7,
+          "changePct": 13.84,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -182559,7 +182643,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7427 華上生醫 現價 $53.3 (+13.0%)，量 500 張",
+              "title": "🚀【興櫃】7427 華上生醫 現價 $53.7 (+13.84%)，量 500 張",
               "score": 2
             }
           ]
@@ -182573,10 +182657,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 8.55,
-          "high": 8.65,
-          "low": 8.31,
-          "price": 8.48,
-          "changePct": -0.82,
+          "high": 8.98,
+          "low": 8.62,
+          "price": 8.8,
+          "changePct": 2.92,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -182587,8 +182671,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7443 凡事康 現價 $8.48 (-0.82%)，量 500 張",
-              "score": -1
+              "title": "🚀【興櫃】7443 凡事康 現價 $8.8 (+2.92%)，量 500 張",
+              "score": 1
             }
           ]
         },
@@ -182657,10 +182741,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 7.02,
-          "high": 7.09,
-          "low": 6.81,
-          "price": 6.95,
-          "changePct": -1.0,
+          "high": 7.37,
+          "low": 7.09,
+          "price": 7.23,
+          "changePct": 2.99,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -182671,8 +182755,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7516 清淨海 現價 $6.95 (-1.0%)，量 500 張",
-              "score": -1
+              "title": "🚀【興櫃】7516 清淨海 現價 $7.23 (+2.99%)，量 500 張",
+              "score": 1
             }
           ]
         },
@@ -182685,10 +182769,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 19.46,
-          "high": 22.29,
-          "low": 21.41,
-          "price": 21.85,
-          "changePct": 12.28,
+          "high": 22.54,
+          "low": 21.66,
+          "price": 22.1,
+          "changePct": 13.57,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -182699,7 +182783,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7530 鋒魁科技 現價 $21.85 (+12.28%)，量 500 張",
+              "title": "🚀【興櫃】7530 鋒魁科技 現價 $22.1 (+13.57%)，量 500 張",
               "score": 2
             }
           ]
@@ -182733,6 +182817,34 @@
           ]
         },
         {
+          "id": "7551 知識科技",
+          "code": "7551",
+          "name": "知識科技",
+          "boardType": "EMERGING",
+          "isKY": false,
+          "sectorCat": "EMERGING_STAR",
+          "assetType": "STOCK",
+          "open": 11.98,
+          "high": 12.24,
+          "low": 11.76,
+          "price": 12.0,
+          "changePct": 0.17,
+          "volLots": 500,
+          "pe": 26.5,
+          "yield": 1.3,
+          "fairValue": 11.98,
+          "allowMarginShort": false,
+          "allowSBL": false,
+          "sblFeeRate": 9.5,
+          "haltReason": "興櫃無融券制度(無漲跌幅限制)",
+          "news": [
+            {
+              "title": "🚀【興櫃】7551 知識科技 現價 $12.0 (+0.17%)，量 500 張",
+              "score": 1
+            }
+          ]
+        },
+        {
           "id": "7558 群利科技",
           "code": "7558",
           "name": "群利科技",
@@ -182757,6 +182869,34 @@
             {
               "title": "🚀【興櫃】7558 群利科技 現價 $16.3 (-0.31%)，量 500 張",
               "score": -1
+            }
+          ]
+        },
+        {
+          "id": "7561 光晟生技",
+          "code": "7561",
+          "name": "光晟生技",
+          "boardType": "EMERGING",
+          "isKY": false,
+          "sectorCat": "EMERGING_STAR",
+          "assetType": "STOCK",
+          "open": 17.1,
+          "high": 17.59,
+          "low": 16.91,
+          "price": 17.25,
+          "changePct": 0.88,
+          "volLots": 500,
+          "pe": 26.5,
+          "yield": 1.3,
+          "fairValue": 17.1,
+          "allowMarginShort": false,
+          "allowSBL": false,
+          "sblFeeRate": 9.5,
+          "haltReason": "興櫃無融券制度(無漲跌幅限制)",
+          "news": [
+            {
+              "title": "🚀【興櫃】7561 光晟生技 現價 $17.25 (+0.88%)，量 500 張",
+              "score": 1
             }
           ]
         },
@@ -182909,10 +183049,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 14.57,
-          "high": 15.4,
-          "low": 14.8,
-          "price": 15.1,
-          "changePct": 3.64,
+          "high": 15.5,
+          "low": 14.9,
+          "price": 15.2,
+          "changePct": 4.32,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -182923,7 +183063,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7595 世基生醫 現價 $15.1 (+3.64%)，量 500 張",
+              "title": "🚀【興櫃】7595 世基生醫 現價 $15.2 (+4.32%)，量 500 張",
               "score": 1
             }
           ]
@@ -182965,10 +183105,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 395.65,
-          "high": 385.56,
-          "low": 370.44,
-          "price": 378.0,
-          "changePct": -4.46,
+          "high": 387.09,
+          "low": 371.91,
+          "price": 379.5,
+          "changePct": -4.08,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -182979,7 +183119,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7669 碩正科技 現價 $378.0 (-4.46%)，量 500 張",
+              "title": "🚀【興櫃】7669 碩正科技 現價 $379.5 (-4.08%)，量 500 張",
               "score": -1
             }
           ]
@@ -182993,10 +183133,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 612.04,
-          "high": 592.62,
-          "low": 569.38,
-          "price": 581.0,
-          "changePct": -5.07,
+          "high": 606.9,
+          "low": 583.1,
+          "price": 595.0,
+          "changePct": -2.78,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -183007,7 +183147,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7686 捷立康 現價 $581.0 (-5.07%)，量 500 張",
+              "title": "🚀【興櫃】7686 捷立康 現價 $595.0 (-2.78%)，量 500 張",
               "score": -1
             }
           ]
@@ -183049,10 +183189,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 70.29,
-          "high": 71.6,
-          "low": 68.8,
-          "price": 70.2,
-          "changePct": -0.13,
+          "high": 71.71,
+          "low": 68.89,
+          "price": 70.3,
+          "changePct": 0.01,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -183063,8 +183203,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7707 益芯科 現價 $70.2 (-0.13%)，量 500 張",
-              "score": -1
+              "title": "🚀【興櫃】7707 益芯科 現價 $70.3 (+0.01%)，量 500 張",
+              "score": 1
             }
           ]
         },
@@ -183077,10 +183217,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 41.89,
-          "high": 40.85,
-          "low": 39.25,
-          "price": 40.05,
-          "changePct": -4.39,
+          "high": 40.6,
+          "low": 39.0,
+          "price": 39.8,
+          "changePct": -4.99,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -183091,7 +183231,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7719 碳基 現價 $40.05 (-4.39%)，量 500 張",
+              "title": "🚀【興櫃】7719 碳基 現價 $39.8 (-4.99%)，量 500 張",
               "score": -1
             }
           ]
@@ -183105,10 +183245,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 14.23,
-          "high": 14.54,
-          "low": 13.96,
-          "price": 14.25,
-          "changePct": 0.14,
+          "high": 14.48,
+          "low": 13.92,
+          "price": 14.2,
+          "changePct": -0.21,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -183119,8 +183259,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7724 諾亞克 現價 $14.25 (+0.14%)，量 500 張",
-              "score": 1
+              "title": "🚀【興櫃】7724 諾亞克 現價 $14.2 (-0.21%)，量 500 張",
+              "score": -1
             }
           ]
         },
@@ -183189,10 +183329,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 154.23,
-          "high": 158.1,
-          "low": 151.9,
-          "price": 155.0,
-          "changePct": 0.5,
+          "high": 158.61,
+          "low": 152.39,
+          "price": 155.5,
+          "changePct": 0.82,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -183203,7 +183343,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7729 仲恩生醫 現價 $155.0 (+0.5%)，量 500 張",
+              "title": "🚀【興櫃】7729 仲恩生醫 現價 $155.5 (+0.82%)，量 500 張",
               "score": 1
             }
           ]
@@ -183217,10 +183357,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 4.0,
-          "high": 3.95,
-          "low": 3.79,
-          "price": 3.87,
-          "changePct": -3.25,
+          "high": 3.96,
+          "low": 3.8,
+          "price": 3.88,
+          "changePct": -3.0,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -183231,7 +183371,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7731 火星生技* 現價 $3.87 (-3.25%)，量 500 張",
+              "title": "🚀【興櫃】7731 火星生技* 現價 $3.88 (-3.0%)，量 500 張",
               "score": -1
             }
           ]
@@ -183245,10 +183385,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 140.88,
-          "high": 140.76,
-          "low": 135.24,
-          "price": 138.0,
-          "changePct": -2.04,
+          "high": 147.39,
+          "low": 141.61,
+          "price": 144.5,
+          "changePct": 2.57,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -183259,8 +183399,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7735 台智雲 現價 $138.0 (-2.04%)，量 500 張",
-              "score": -1
+              "title": "🚀【興櫃】7735 台智雲 現價 $144.5 (+2.57%)，量 500 張",
+              "score": 1
             }
           ]
         },
@@ -183273,10 +183413,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 14.93,
-          "high": 14.43,
-          "low": 13.87,
-          "price": 14.15,
-          "changePct": -5.22,
+          "high": 14.54,
+          "low": 13.96,
+          "price": 14.25,
+          "changePct": -4.55,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -183287,7 +183427,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7737 凱鈿 現價 $14.15 (-5.22%)，量 500 張",
+              "title": "🚀【興櫃】7737 凱鈿 現價 $14.25 (-4.55%)，量 500 張",
               "score": -1
             }
           ]
@@ -183301,10 +183441,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 59.47,
-          "high": 57.83,
-          "low": 55.57,
-          "price": 56.7,
-          "changePct": -4.66,
+          "high": 59.36,
+          "low": 57.04,
+          "price": 58.2,
+          "changePct": -2.14,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -183315,7 +183455,35 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7742 天弘化 現價 $56.7 (-4.66%)，量 500 張",
+              "title": "🚀【興櫃】7742 天弘化 現價 $58.2 (-2.14%)，量 500 張",
+              "score": -1
+            }
+          ]
+        },
+        {
+          "id": "7748 鑫囍創業",
+          "code": "7748",
+          "name": "鑫囍創業",
+          "boardType": "EMERGING",
+          "isKY": false,
+          "sectorCat": "EMERGING_STAR",
+          "assetType": "STOCK",
+          "open": 12.5,
+          "high": 12.65,
+          "low": 12.15,
+          "price": 12.4,
+          "changePct": -0.8,
+          "volLots": 500,
+          "pe": 26.5,
+          "yield": 1.3,
+          "fairValue": 12.5,
+          "allowMarginShort": false,
+          "allowSBL": false,
+          "sblFeeRate": 9.5,
+          "haltReason": "興櫃無融券制度(無漲跌幅限制)",
+          "news": [
+            {
+              "title": "🚀【興櫃】7748 鑫囍創業 現價 $12.4 (-0.8%)，量 500 張",
               "score": -1
             }
           ]
@@ -183329,10 +183497,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 74.06,
-          "high": 73.34,
-          "low": 70.46,
-          "price": 71.9,
-          "changePct": -2.92,
+          "high": 75.48,
+          "low": 72.52,
+          "price": 74.0,
+          "changePct": -0.08,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -183343,7 +183511,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7754 安基生技 現價 $71.9 (-2.92%)，量 500 張",
+              "title": "🚀【興櫃】7754 安基生技 現價 $74.0 (-0.08%)，量 500 張",
               "score": -1
             }
           ]
@@ -183417,10 +183585,10 @@
           "sectorCat": "SHIPPING",
           "assetType": "STOCK",
           "open": 48.69,
-          "high": 52.02,
-          "low": 49.98,
-          "price": 51.0,
-          "changePct": 4.74,
+          "high": 51.92,
+          "low": 49.88,
+          "price": 50.9,
+          "changePct": 4.54,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -183431,7 +183599,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7759 視航生醫 現價 $51.0 (+4.74%)，量 500 張",
+              "title": "🚀【興櫃】7759 視航生醫 現價 $50.9 (+4.54%)，量 500 張",
               "score": 1
             }
           ]
@@ -183445,10 +183613,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 36.49,
-          "high": 35.75,
-          "low": 34.35,
-          "price": 35.05,
-          "changePct": -3.95,
+          "high": 37.23,
+          "low": 35.77,
+          "price": 36.5,
+          "changePct": 0.03,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -183459,8 +183627,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7761 三大未來 現價 $35.05 (-3.95%)，量 500 張",
-              "score": -1
+              "title": "🚀【興櫃】7761 三大未來 現價 $36.5 (+0.03%)，量 500 張",
+              "score": 1
             }
           ]
         },
@@ -183473,10 +183641,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 43.88,
-          "high": 44.06,
-          "low": 42.34,
-          "price": 43.2,
-          "changePct": -1.55,
+          "high": 44.01,
+          "low": 42.29,
+          "price": 43.15,
+          "changePct": -1.66,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -183487,7 +183655,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7762 吉晟生 現價 $43.2 (-1.55%)，量 500 張",
+              "title": "🚀【興櫃】7762 吉晟生 現價 $43.15 (-1.66%)，量 500 張",
               "score": -1
             }
           ]
@@ -183501,10 +183669,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 100.28,
-          "high": 98.94,
-          "low": 95.06,
-          "price": 97.0,
-          "changePct": -3.27,
+          "high": 100.98,
+          "low": 97.02,
+          "price": 99.0,
+          "changePct": -1.28,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -183515,7 +183683,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7763 崇舜 現價 $97.0 (-3.27%)，量 500 張",
+              "title": "🚀【興櫃】7763 崇舜 現價 $99.0 (-1.28%)，量 500 張",
               "score": -1
             }
           ]
@@ -183529,10 +183697,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 9.29,
-          "high": 10.3,
-          "low": 9.9,
-          "price": 10.1,
-          "changePct": 8.72,
+          "high": 10.35,
+          "low": 9.95,
+          "price": 10.15,
+          "changePct": 9.26,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -183543,7 +183711,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7764 聖州 現價 $10.1 (+8.72%)，量 500 張",
+              "title": "🚀【興櫃】7764 聖州 現價 $10.15 (+9.26%)，量 500 張",
               "score": 2
             }
           ]
@@ -183557,10 +183725,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 39.6,
-          "high": 39.78,
-          "low": 38.22,
-          "price": 39.0,
-          "changePct": -1.52,
+          "high": 40.29,
+          "low": 38.71,
+          "price": 39.5,
+          "changePct": -0.25,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -183571,7 +183739,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7771 綠基 現價 $39.0 (-1.52%)，量 500 張",
+              "title": "🚀【興櫃】7771 綠基 現價 $39.5 (-0.25%)，量 500 張",
               "score": -1
             }
           ]
@@ -183585,10 +183753,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 20.54,
-          "high": 21.57,
-          "low": 20.73,
-          "price": 21.15,
-          "changePct": 2.97,
+          "high": 20.71,
+          "low": 19.89,
+          "price": 20.3,
+          "changePct": -1.17,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -183599,8 +183767,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7773 富禾生醫 現價 $21.15 (+2.97%)，量 500 張",
-              "score": 1
+              "title": "🚀【興櫃】7773 富禾生醫 現價 $20.3 (-1.17%)，量 500 張",
+              "score": -1
             }
           ]
         },
@@ -183641,10 +183809,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 25.19,
-          "high": 24.63,
-          "low": 23.67,
-          "price": 24.15,
-          "changePct": -4.13,
+          "high": 25.5,
+          "low": 24.5,
+          "price": 25.0,
+          "changePct": -0.75,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -183655,7 +183823,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7779 鍇睿國際 現價 $24.15 (-4.13%)，量 500 張",
+              "title": "🚀【興櫃】7779 鍇睿國際 現價 $25.0 (-0.75%)，量 500 張",
               "score": -1
             }
           ]
@@ -183669,10 +183837,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 19.19,
-          "high": 20.76,
-          "low": 19.94,
-          "price": 20.35,
-          "changePct": 6.04,
+          "high": 20.81,
+          "low": 19.99,
+          "price": 20.4,
+          "changePct": 6.31,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -183683,7 +183851,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7781 昕力資* 現價 $20.35 (+6.04%)，量 500 張",
+              "title": "🚀【興櫃】7781 昕力資* 現價 $20.4 (+6.31%)，量 500 張",
               "score": 2
             }
           ]
@@ -183725,10 +183893,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 8.62,
-          "high": 8.72,
-          "low": 8.38,
-          "price": 8.55,
-          "changePct": -0.81,
+          "high": 8.79,
+          "low": 8.45,
+          "price": 8.62,
+          "changePct": 0.0,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -183739,8 +183907,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7784 安邦生技* 現價 $8.55 (-0.81%)，量 500 張",
-              "score": -1
+              "title": "🚀【興櫃】7784 安邦生技* 現價 $8.62 (+0.0%)，量 500 張",
+              "score": 1
             }
           ]
         },
@@ -183753,10 +183921,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 40.91,
-          "high": 39.73,
-          "low": 38.17,
-          "price": 38.95,
-          "changePct": -4.79,
+          "high": 38.05,
+          "low": 36.55,
+          "price": 37.3,
+          "changePct": -8.82,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -183767,7 +183935,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7785 北祥科服 現價 $38.95 (-4.79%)，量 500 張",
+              "title": "🚀【興櫃】7785 北祥科服 現價 $37.3 (-8.82%)，量 500 張",
               "score": -1
             }
           ]
@@ -183809,10 +183977,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 49.52,
-          "high": 48.09,
-          "low": 46.21,
-          "price": 47.15,
-          "changePct": -4.79,
+          "high": 50.29,
+          "low": 48.31,
+          "price": 49.3,
+          "changePct": -0.44,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -183823,7 +183991,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7796 擷發科 現價 $47.15 (-4.79%)，量 500 張",
+              "title": "🚀【興櫃】7796 擷發科 現價 $49.3 (-0.44%)，量 500 張",
               "score": -1
             }
           ]
@@ -183837,10 +184005,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 49.78,
-          "high": 49.27,
-          "low": 47.33,
-          "price": 48.3,
-          "changePct": -2.97,
+          "high": 51.0,
+          "low": 49.0,
+          "price": 50.0,
+          "changePct": 0.44,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -183851,8 +184019,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7797 Q Burger 現價 $48.3 (-2.97%)，量 500 張",
-              "score": -1
+              "title": "🚀【興櫃】7797 Q Burger 現價 $50.0 (+0.44%)，量 500 張",
+              "score": 1
             }
           ]
         },
@@ -183893,10 +184061,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 30.5,
-          "high": 32.64,
-          "low": 31.36,
-          "price": 32.0,
-          "changePct": 4.92,
+          "high": 32.84,
+          "low": 31.56,
+          "price": 32.2,
+          "changePct": 5.57,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -183907,8 +184075,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7808 訊聯智藥 現價 $32.0 (+4.92%)，量 500 張",
-              "score": 1
+              "title": "🚀【興櫃】7808 訊聯智藥 現價 $32.2 (+5.57%)，量 500 張",
+              "score": 2
             }
           ]
         },
@@ -183949,10 +184117,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 216.18,
-          "high": 210.63,
-          "low": 202.37,
-          "price": 206.5,
-          "changePct": -4.48,
+          "high": 218.79,
+          "low": 210.21,
+          "price": 214.5,
+          "changePct": -0.78,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -183963,7 +184131,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7815 新特 現價 $206.5 (-4.48%)，量 500 張",
+              "title": "🚀【興櫃】7815 新特 現價 $214.5 (-0.78%)，量 500 張",
               "score": -1
             }
           ]
@@ -184033,10 +184201,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 38.35,
-          "high": 37.18,
-          "low": 35.72,
-          "price": 36.45,
-          "changePct": -4.95,
+          "high": 37.48,
+          "low": 36.02,
+          "price": 36.75,
+          "changePct": -4.17,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -184047,7 +184215,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7826 極風雲創 現價 $36.45 (-4.95%)，量 500 張",
+              "title": "🚀【興櫃】7826 極風雲創 現價 $36.75 (-4.17%)，量 500 張",
               "score": -1
             }
           ]
@@ -184177,10 +184345,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 28.87,
-          "high": 38.05,
-          "low": 36.55,
-          "price": 37.3,
-          "changePct": 29.2,
+          "high": 38.76,
+          "low": 37.24,
+          "price": 38.0,
+          "changePct": 31.62,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -184191,7 +184359,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7841 經貿聯網 現價 $37.3 (+29.2%)，量 500 張",
+              "title": "🚀【興櫃】7841 經貿聯網 現價 $38.0 (+31.62%)，量 500 張",
               "score": 2
             }
           ]
@@ -184345,10 +184513,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 297.06,
-          "high": 289.17,
-          "low": 277.83,
-          "price": 283.5,
-          "changePct": -4.56,
+          "high": 285.09,
+          "low": 273.91,
+          "price": 279.5,
+          "changePct": -5.91,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -184359,7 +184527,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7853 政美應用 現價 $283.5 (-4.56%)，量 500 張",
+              "title": "🚀【興櫃】7853 政美應用 現價 $279.5 (-5.91%)，量 500 張",
               "score": -1
             }
           ]
@@ -184373,10 +184541,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 49.2,
-          "high": 49.47,
-          "low": 47.53,
-          "price": 48.5,
-          "changePct": -1.42,
+          "high": 48.45,
+          "low": 46.55,
+          "price": 47.5,
+          "changePct": -3.46,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -184387,7 +184555,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7854 佐茂 現價 $48.5 (-1.42%)，量 500 張",
+              "title": "🚀【興櫃】7854 佐茂 現價 $47.5 (-3.46%)，量 500 張",
               "score": -1
             }
           ]
@@ -184401,10 +184569,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 18.05,
-          "high": 17.59,
-          "low": 16.91,
-          "price": 17.25,
-          "changePct": -4.43,
+          "high": 18.36,
+          "low": 17.64,
+          "price": 18.0,
+          "changePct": -0.28,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -184415,7 +184583,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7857 合水先進 現價 $17.25 (-4.43%)，量 500 張",
+              "title": "🚀【興櫃】7857 合水先進 現價 $18.0 (-0.28%)，量 500 張",
               "score": -1
             }
           ]
@@ -184429,10 +184597,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 82.61,
-          "high": 78.54,
-          "low": 75.46,
-          "price": 77.0,
-          "changePct": -6.79,
+          "high": 78.95,
+          "low": 75.85,
+          "price": 77.4,
+          "changePct": -6.31,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -184443,7 +184611,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7858 芝普 現價 $77.0 (-6.79%)，量 500 張",
+              "title": "🚀【興櫃】7858 芝普 現價 $77.4 (-6.31%)，量 500 張",
               "score": -1
             }
           ]
@@ -184601,10 +184769,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 89.68,
-          "high": 83.84,
-          "low": 80.56,
-          "price": 82.2,
-          "changePct": -8.34,
+          "high": 84.05,
+          "low": 80.75,
+          "price": 82.4,
+          "changePct": -8.12,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -184615,7 +184783,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7866 丹立 現價 $82.2 (-8.34%)，量 500 張",
+              "title": "🚀【興櫃】7866 丹立 現價 $82.4 (-8.12%)，量 500 張",
               "score": -1
             }
           ]
@@ -184629,10 +184797,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 57.45,
-          "high": 59.06,
-          "low": 56.74,
-          "price": 57.9,
-          "changePct": 0.78,
+          "high": 60.08,
+          "low": 57.72,
+          "price": 58.9,
+          "changePct": 2.52,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -184643,7 +184811,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7868 聖育 現價 $57.9 (+0.78%)，量 500 張",
+              "title": "🚀【興櫃】7868 聖育 現價 $58.9 (+2.52%)，量 500 張",
               "score": 1
             }
           ]
@@ -184685,10 +184853,10 @@
           "sectorCat": "KY_GLOBAL",
           "assetType": "STOCK",
           "open": 90.03,
-          "high": 99.65,
-          "low": 95.75,
-          "price": 97.7,
-          "changePct": 8.52,
+          "high": 99.45,
+          "low": 95.55,
+          "price": 97.5,
+          "changePct": 8.3,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -184699,7 +184867,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7871 安立璽榮-KY 現價 $97.7 (+8.52%)，量 500 張",
+              "title": "🚀【興櫃】7871 安立璽榮-KY 現價 $97.5 (+8.3%)，量 500 張",
               "score": 2
             }
           ]
@@ -184769,10 +184937,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 28.65,
-          "high": 30.4,
-          "low": 29.2,
-          "price": 29.8,
-          "changePct": 4.01,
+          "high": 30.45,
+          "low": 29.25,
+          "price": 29.85,
+          "changePct": 4.19,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -184783,7 +184951,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7877 海利普 現價 $29.8 (+4.01%)，量 500 張",
+              "title": "🚀【興櫃】7877 海利普 現價 $29.85 (+4.19%)，量 500 張",
               "score": 1
             }
           ]
@@ -184797,10 +184965,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 95.4,
-          "high": 94.86,
-          "low": 91.14,
-          "price": 93.0,
-          "changePct": -2.52,
+          "high": 97.1,
+          "low": 93.3,
+          "price": 95.2,
+          "changePct": -0.21,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -184811,7 +184979,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7878 藥祇 現價 $93.0 (-2.52%)，量 500 張",
+              "title": "🚀【興櫃】7878 藥祇 現價 $95.2 (-0.21%)，量 500 張",
               "score": -1
             }
           ]
@@ -184825,10 +184993,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 39.4,
-          "high": 39.98,
-          "low": 38.42,
-          "price": 39.2,
-          "changePct": -0.51,
+          "high": 40.6,
+          "low": 39.0,
+          "price": 39.8,
+          "changePct": 1.02,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -184839,8 +185007,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7879 益材科技 現價 $39.2 (-0.51%)，量 500 張",
-              "score": -1
+              "title": "🚀【興櫃】7879 益材科技 現價 $39.8 (+1.02%)，量 500 張",
+              "score": 1
             }
           ]
         },
@@ -184853,10 +185021,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 99.51,
-          "high": 94.25,
-          "low": 90.55,
-          "price": 92.4,
-          "changePct": -7.15,
+          "high": 91.9,
+          "low": 88.3,
+          "price": 90.1,
+          "changePct": -9.46,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -184867,7 +185035,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7880 聖凰 現價 $92.4 (-7.15%)，量 500 張",
+              "title": "🚀【興櫃】7880 聖凰 現價 $90.1 (-9.46%)，量 500 張",
               "score": -1
             }
           ]
@@ -184937,10 +185105,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 239.14,
-          "high": 233.07,
-          "low": 223.93,
-          "price": 228.5,
-          "changePct": -4.45,
+          "high": 235.11,
+          "low": 225.89,
+          "price": 230.5,
+          "changePct": -3.61,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -184951,7 +185119,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7883 饗賓 現價 $228.5 (-4.45%)，量 500 張",
+              "title": "🚀【興櫃】7883 饗賓 現價 $230.5 (-3.61%)，量 500 張",
               "score": -1
             }
           ]
@@ -184965,10 +185133,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 28.56,
-          "high": 28.0,
-          "low": 26.9,
-          "price": 27.45,
-          "changePct": -3.89,
+          "high": 29.27,
+          "low": 28.13,
+          "price": 28.7,
+          "changePct": 0.49,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -184979,8 +185147,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7885 宏羚 現價 $27.45 (-3.89%)，量 500 張",
-              "score": -1
+              "title": "🚀【興櫃】7885 宏羚 現價 $28.7 (+0.49%)，量 500 張",
+              "score": 1
             }
           ]
         },
@@ -184993,10 +185161,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 80.84,
-          "high": 81.19,
-          "low": 78.01,
-          "price": 79.6,
-          "changePct": -1.53,
+          "high": 81.29,
+          "low": 78.11,
+          "price": 79.7,
+          "changePct": -1.41,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -185007,7 +185175,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7886 科建 現價 $79.6 (-1.53%)，量 500 張",
+              "title": "🚀【興櫃】7886 科建 現價 $79.7 (-1.41%)，量 500 張",
               "score": -1
             }
           ]
@@ -185021,10 +185189,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 84.03,
-          "high": 83.03,
-          "low": 79.77,
-          "price": 81.4,
-          "changePct": -3.13,
+          "high": 83.13,
+          "low": 79.87,
+          "price": 81.5,
+          "changePct": -3.01,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -185035,7 +185203,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7887 宇川精材 現價 $81.4 (-3.13%)，量 500 張",
+              "title": "🚀【興櫃】7887 宇川精材 現價 $81.5 (-3.01%)，量 500 張",
               "score": -1
             }
           ]
@@ -185049,10 +185217,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 24.54,
-          "high": 24.12,
-          "low": 23.18,
-          "price": 23.65,
-          "changePct": -3.63,
+          "high": 24.17,
+          "low": 23.23,
+          "price": 23.7,
+          "changePct": -3.42,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -185063,7 +185231,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7888 麗寶新藥 現價 $23.65 (-3.63%)，量 500 張",
+              "title": "🚀【興櫃】7888 麗寶新藥 現價 $23.7 (-3.42%)，量 500 張",
               "score": -1
             }
           ]
@@ -185133,10 +185301,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 323.64,
-          "high": 322.32,
-          "low": 309.68,
-          "price": 316.0,
-          "changePct": -2.36,
+          "high": 321.3,
+          "low": 308.7,
+          "price": 315.0,
+          "changePct": -2.67,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -185147,7 +185315,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7892 元鈦科 現價 $316.0 (-2.36%)，量 500 張",
+              "title": "🚀【興櫃】7892 元鈦科 現價 $315.0 (-2.67%)，量 500 張",
               "score": -1
             }
           ]
@@ -185161,10 +185329,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 113.22,
-          "high": 119.85,
-          "low": 115.15,
-          "price": 117.5,
-          "changePct": 3.78,
+          "high": 120.36,
+          "low": 115.64,
+          "price": 118.0,
+          "changePct": 4.22,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -185175,7 +185343,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7893 睿信 現價 $117.5 (+3.78%)，量 500 張",
+              "title": "🚀【興櫃】7893 睿信 現價 $118.0 (+4.22%)，量 500 張",
               "score": 1
             }
           ]
@@ -185189,10 +185357,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 111.37,
-          "high": 110.67,
-          "low": 106.33,
-          "price": 108.5,
-          "changePct": -2.58,
+          "high": 111.18,
+          "low": 106.82,
+          "price": 109.0,
+          "changePct": -2.13,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -185203,7 +185371,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7894 瀚軒 現價 $108.5 (-2.58%)，量 500 張",
+              "title": "🚀【興櫃】7894 瀚軒 現價 $109.0 (-2.13%)，量 500 張",
               "score": -1
             }
           ]
@@ -185245,10 +185413,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 124.83,
-          "high": 125.97,
-          "low": 121.03,
-          "price": 123.5,
-          "changePct": -1.07,
+          "high": 127.5,
+          "low": 122.5,
+          "price": 125.0,
+          "changePct": 0.14,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -185259,8 +185427,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7896 喬越 現價 $123.5 (-1.07%)，量 500 張",
-              "score": -1
+              "title": "🚀【興櫃】7896 喬越 現價 $125.0 (+0.14%)，量 500 張",
+              "score": 1
             }
           ]
         },
@@ -185301,10 +185469,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 229.97,
-          "high": 236.13,
-          "low": 226.87,
-          "price": 231.5,
-          "changePct": 0.67,
+          "high": 240.21,
+          "low": 230.79,
+          "price": 235.5,
+          "changePct": 2.4,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -185315,7 +185483,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7898 乾瞻 現價 $231.5 (+0.67%)，量 500 張",
+              "title": "🚀【興櫃】7898 乾瞻 現價 $235.5 (+2.4%)，量 500 張",
               "score": 1
             }
           ]
@@ -185329,10 +185497,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 290.39,
-          "high": 275.4,
-          "low": 264.6,
-          "price": 270.0,
-          "changePct": -7.02,
+          "high": 276.42,
+          "low": 265.58,
+          "price": 271.0,
+          "changePct": -6.68,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -185343,7 +185511,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7899 景美 現價 $270.0 (-7.02%)，量 500 張",
+              "title": "🚀【興櫃】7899 景美 現價 $271.0 (-6.68%)，量 500 張",
               "score": -1
             }
           ]
@@ -185385,10 +185553,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 191.3,
-          "high": 178.5,
-          "low": 171.5,
-          "price": 175.0,
-          "changePct": -8.52,
+          "high": 181.05,
+          "low": 173.95,
+          "price": 177.5,
+          "changePct": -7.21,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -185399,7 +185567,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7907 錸恩帕斯 現價 $175.0 (-8.52%)，量 500 張",
+              "title": "🚀【興櫃】7907 錸恩帕斯 現價 $177.5 (-7.21%)，量 500 張",
               "score": -1
             }
           ]
@@ -185413,10 +185581,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 340.51,
-          "high": 332.52,
-          "low": 319.48,
-          "price": 326.0,
-          "changePct": -4.26,
+          "high": 336.09,
+          "low": 322.91,
+          "price": 329.5,
+          "changePct": -3.23,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -185427,7 +185595,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7909 鈺祥 現價 $326.0 (-4.26%)，量 500 張",
+              "title": "🚀【興櫃】7909 鈺祥 現價 $329.5 (-3.23%)，量 500 張",
               "score": -1
             }
           ]
@@ -185497,10 +185665,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 336.38,
-          "high": 313.14,
-          "low": 300.86,
-          "price": 307.0,
-          "changePct": -8.73,
+          "high": 322.83,
+          "low": 310.17,
+          "price": 316.5,
+          "changePct": -5.91,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -185511,7 +185679,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7913 通寶半導體 現價 $307.0 (-8.73%)，量 500 張",
+              "title": "🚀【興櫃】7913 通寶半導體 現價 $316.5 (-5.91%)，量 500 張",
               "score": -1
             }
           ]
@@ -185525,10 +185693,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 205.25,
-          "high": 200.94,
-          "low": 193.06,
-          "price": 197.0,
-          "changePct": -4.02,
+          "high": 197.88,
+          "low": 190.12,
+          "price": 194.0,
+          "changePct": -5.48,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -185539,7 +185707,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7915 廌家 現價 $197.0 (-4.02%)，量 500 張",
+              "title": "🚀【興櫃】7915 廌家 現價 $194.0 (-5.48%)，量 500 張",
               "score": -1
             }
           ]
@@ -185553,10 +185721,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 210.15,
-          "high": 190.74,
-          "low": 183.26,
-          "price": 187.0,
-          "changePct": -11.02,
+          "high": 196.35,
+          "low": 188.65,
+          "price": 192.5,
+          "changePct": -8.4,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -185567,7 +185735,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7917 源傑科技 現價 $187.0 (-11.02%)，量 500 張",
+              "title": "🚀【興櫃】7917 源傑科技 現價 $192.5 (-8.4%)，量 500 張",
               "score": -1
             }
           ]
@@ -185581,10 +185749,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 491.02,
-          "high": 494.7,
-          "low": 475.3,
-          "price": 485.0,
-          "changePct": -1.23,
+          "high": 485.52,
+          "low": 466.48,
+          "price": 476.0,
+          "changePct": -3.06,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -185595,7 +185763,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7918 創鉅材料 現價 $485.0 (-1.23%)，量 500 張",
+              "title": "🚀【興櫃】7918 創鉅材料 現價 $476.0 (-3.06%)，量 500 張",
               "score": -1
             }
           ]
@@ -185637,10 +185805,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 5.73,
-          "high": 5.78,
-          "low": 5.56,
-          "price": 5.67,
-          "changePct": -1.05,
+          "high": 5.82,
+          "low": 5.6,
+          "price": 5.71,
+          "changePct": -0.35,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -185651,7 +185819,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7920 瀚陽* 現價 $5.67 (-1.05%)，量 500 張",
+              "title": "🚀【興櫃】7920 瀚陽* 現價 $5.71 (-0.35%)，量 500 張",
               "score": -1
             }
           ]
@@ -185721,10 +185889,10 @@
           "sectorCat": "KY_GLOBAL",
           "assetType": "STOCK",
           "open": 308.04,
-          "high": 312.12,
-          "low": 299.88,
-          "price": 306.0,
-          "changePct": -0.66,
+          "high": 314.16,
+          "low": 301.84,
+          "price": 308.0,
+          "changePct": -0.01,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -185735,7 +185903,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7924 TLC-KY 現價 $306.0 (-0.66%)，量 500 張",
+              "title": "🚀【興櫃】7924 TLC-KY 現價 $308.0 (-0.01%)，量 500 張",
               "score": -1
             }
           ]
@@ -185833,10 +186001,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 188.66,
-          "high": 187.68,
-          "low": 180.32,
-          "price": 184.0,
-          "changePct": -2.47,
+          "high": 188.19,
+          "low": 180.81,
+          "price": 184.5,
+          "changePct": -2.21,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -185847,7 +186015,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7928 合聖科技* 現價 $184.0 (-2.47%)，量 500 張",
+              "title": "🚀【興櫃】7928 合聖科技* 現價 $184.5 (-2.21%)，量 500 張",
               "score": -1
             }
           ]
@@ -185861,10 +186029,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 198.36,
-          "high": 200.94,
-          "low": 193.06,
-          "price": 197.0,
-          "changePct": -0.69,
+          "high": 204.0,
+          "low": 196.0,
+          "price": 200.0,
+          "changePct": 0.83,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -185875,8 +186043,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7929 碩通 現價 $197.0 (-0.69%)，量 500 張",
-              "score": -1
+              "title": "🚀【興櫃】7929 碩通 現價 $200.0 (+0.83%)，量 500 張",
+              "score": 1
             }
           ]
         },
@@ -185889,10 +186057,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 158.26,
-          "high": 141.78,
-          "low": 136.22,
-          "price": 139.0,
-          "changePct": -12.17,
+          "high": 142.8,
+          "low": 137.2,
+          "price": 140.0,
+          "changePct": -11.54,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -185903,7 +186071,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7930 威世波 現價 $139.0 (-12.17%)，量 500 張",
+              "title": "🚀【興櫃】7930 威世波 現價 $140.0 (-11.54%)，量 500 張",
               "score": -1
             }
           ]
@@ -185917,10 +186085,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 167.42,
-          "high": 172.38,
-          "low": 165.62,
-          "price": 169.0,
-          "changePct": 0.94,
+          "high": 171.36,
+          "low": 164.64,
+          "price": 168.0,
+          "changePct": 0.35,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -185931,7 +186099,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7932 昱鐳應材 現價 $169.0 (+0.94%)，量 500 張",
+              "title": "🚀【興櫃】7932 昱鐳應材 現價 $168.0 (+0.35%)，量 500 張",
               "score": 1
             }
           ]
@@ -185973,10 +186141,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 443.42,
-          "high": 430.95,
-          "low": 414.05,
-          "price": 422.5,
-          "changePct": -4.72,
+          "high": 431.46,
+          "low": 414.54,
+          "price": 423.0,
+          "changePct": -4.61,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -185987,7 +186155,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7934 鋒霈環境科技 現價 $422.5 (-4.72%)，量 500 張",
+              "title": "🚀【興櫃】7934 鋒霈環境科技 現價 $423.0 (-4.61%)，量 500 張",
               "score": -1
             }
           ]
@@ -186057,10 +186225,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 110.82,
-          "high": 113.22,
-          "low": 108.78,
-          "price": 111.0,
-          "changePct": 0.16,
+          "high": 112.71,
+          "low": 108.29,
+          "price": 110.5,
+          "changePct": -0.29,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -186071,8 +186239,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7939 技宸 現價 $111.0 (+0.16%)，量 500 張",
-              "score": 1
+              "title": "🚀【興櫃】7939 技宸 現價 $110.5 (-0.29%)，量 500 張",
+              "score": -1
             }
           ]
         },
@@ -186085,10 +186253,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 394.69,
-          "high": 360.57,
-          "low": 346.43,
-          "price": 353.5,
-          "changePct": -10.44,
+          "high": 368.22,
+          "low": 353.78,
+          "price": 361.0,
+          "changePct": -8.54,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -186099,36 +186267,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7942 東佑達 現價 $353.5 (-10.44%)，量 500 張",
+              "title": "🚀【興櫃】7942 東佑達 現價 $361.0 (-8.54%)，量 500 張",
               "score": -1
-            }
-          ]
-        },
-        {
-          "id": "7943 鴻璟科技",
-          "code": "7943",
-          "name": "鴻璟科技",
-          "boardType": "EMERGING",
-          "isKY": false,
-          "sectorCat": "EMERGING_STAR",
-          "assetType": "STOCK",
-          "open": 59.07,
-          "high": 74.66,
-          "low": 71.74,
-          "price": 73.2,
-          "changePct": 23.92,
-          "volLots": 500,
-          "pe": 26.5,
-          "yield": 1.3,
-          "fairValue": 59.07,
-          "allowMarginShort": false,
-          "allowSBL": false,
-          "sblFeeRate": 9.5,
-          "haltReason": "興櫃無融券制度(無漲跌幅限制)",
-          "news": [
-            {
-              "title": "🚀【興櫃】7943 鴻璟科技 現價 $73.2 (+23.92%)，量 500 張",
-              "score": 2
             }
           ]
         },
@@ -186197,10 +186337,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 317.56,
-          "high": 297.84,
-          "low": 286.16,
-          "price": 292.0,
-          "changePct": -8.05,
+          "high": 300.9,
+          "low": 289.1,
+          "price": 295.0,
+          "changePct": -7.1,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -186211,7 +186351,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7947 補丁科 現價 $292.0 (-8.05%)，量 500 張",
+              "title": "🚀【興櫃】7947 補丁科 現價 $295.0 (-7.1%)，量 500 張",
               "score": -1
             }
           ]
@@ -186225,10 +186365,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 73.55,
-          "high": 78.34,
-          "low": 75.26,
-          "price": 76.8,
-          "changePct": 4.42,
+          "high": 77.93,
+          "low": 74.87,
+          "price": 76.4,
+          "changePct": 3.87,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -186239,7 +186379,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7949 耀寬 現價 $76.8 (+4.42%)，量 500 張",
+              "title": "🚀【興櫃】7949 耀寬 現價 $76.4 (+3.87%)，量 500 張",
               "score": 1
             }
           ]
@@ -186281,10 +186421,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 396.87,
-          "high": 402.9,
-          "low": 387.1,
-          "price": 395.0,
-          "changePct": -0.47,
+          "high": 392.7,
+          "low": 377.3,
+          "price": 385.0,
+          "changePct": -2.99,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -186295,7 +186435,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7951 大易橙 現價 $395.0 (-0.47%)，量 500 張",
+              "title": "🚀【興櫃】7951 大易橙 現價 $385.0 (-2.99%)，量 500 張",
               "score": -1
             }
           ]
@@ -186365,10 +186505,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 173.05,
-          "high": 173.4,
-          "low": 166.6,
-          "price": 170.0,
-          "changePct": -1.76,
+          "high": 181.05,
+          "low": 173.95,
+          "price": 177.5,
+          "changePct": 2.57,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -186379,8 +186519,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7955 車麗屋 現價 $170.0 (-1.76%)，量 500 張",
-              "score": -1
+              "title": "🚀【興櫃】7955 車麗屋 現價 $177.5 (+2.57%)，量 500 張",
+              "score": 1
             }
           ]
         },
@@ -186421,10 +186561,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 165.4,
-          "high": 168.3,
-          "low": 161.7,
-          "price": 165.0,
-          "changePct": -0.24,
+          "high": 165.24,
+          "low": 158.76,
+          "price": 162.0,
+          "changePct": -2.06,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -186435,7 +186575,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7957 第一傳動 現價 $165.0 (-0.24%)，量 500 張",
+              "title": "🚀【興櫃】7957 第一傳動 現價 $162.0 (-2.06%)，量 500 張",
               "score": -1
             }
           ]
@@ -186449,10 +186589,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 57.86,
-          "high": 52.33,
-          "low": 50.27,
-          "price": 51.3,
-          "changePct": -11.34,
+          "high": 54.57,
+          "low": 52.43,
+          "price": 53.5,
+          "changePct": -7.54,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -186463,7 +186603,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7958 六俊 現價 $51.3 (-11.34%)，量 500 張",
+              "title": "🚀【興櫃】7958 六俊 現價 $53.5 (-7.54%)，量 500 張",
               "score": -1
             }
           ]
@@ -186477,10 +186617,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 66.22,
-          "high": 64.57,
-          "low": 62.03,
-          "price": 63.3,
-          "changePct": -4.41,
+          "high": 64.26,
+          "low": 61.74,
+          "price": 63.0,
+          "changePct": -4.86,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -186491,7 +186631,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7959 富宸材料 現價 $63.3 (-4.41%)，量 500 張",
+              "title": "🚀【興櫃】7959 富宸材料 現價 $63.0 (-4.86%)，量 500 張",
               "score": -1
             }
           ]
@@ -186561,10 +186701,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 44.34,
-          "high": 44.93,
-          "low": 43.17,
-          "price": 44.05,
-          "changePct": -0.65,
+          "high": 44.37,
+          "low": 42.63,
+          "price": 43.5,
+          "changePct": -1.89,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -186575,7 +186715,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7962 宇田控制 現價 $44.05 (-0.65%)，量 500 張",
+              "title": "🚀【興櫃】7962 宇田控制 現價 $43.5 (-1.89%)，量 500 張",
               "score": -1
             }
           ]
@@ -186617,10 +186757,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 700.1,
-          "high": 647.7,
-          "low": 622.3,
-          "price": 635.0,
-          "changePct": -9.3,
+          "high": 663.0,
+          "low": 637.0,
+          "price": 650.0,
+          "changePct": -7.16,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -186631,7 +186771,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7965 昆桐 現價 $635.0 (-9.3%)，量 500 張",
+              "title": "🚀【興櫃】7965 昆桐 現價 $650.0 (-7.16%)，量 500 張",
               "score": -1
             }
           ]
@@ -186645,10 +186785,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 135.97,
-          "high": 132.6,
-          "low": 127.4,
-          "price": 130.0,
-          "changePct": -4.39,
+          "high": 133.11,
+          "low": 127.89,
+          "price": 130.5,
+          "changePct": -4.02,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -186659,7 +186799,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7966 璦司柏 現價 $130.0 (-4.39%)，量 500 張",
+              "title": "🚀【興櫃】7966 璦司柏 現價 $130.5 (-4.02%)，量 500 張",
               "score": -1
             }
           ]
@@ -186673,10 +186813,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 8.17,
-          "high": 8.36,
-          "low": 8.04,
-          "price": 8.2,
-          "changePct": 0.37,
+          "high": 8.49,
+          "low": 8.15,
+          "price": 8.32,
+          "changePct": 1.84,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -186687,7 +186827,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7967 旭電馳* 現價 $8.2 (+0.37%)，量 500 張",
+              "title": "🚀【興櫃】7967 旭電馳* 現價 $8.32 (+1.84%)，量 500 張",
               "score": 1
             }
           ]
@@ -186729,10 +186869,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 60.44,
-          "high": 64.26,
-          "low": 61.74,
-          "price": 63.0,
-          "changePct": 4.24,
+          "high": 64.87,
+          "low": 62.33,
+          "price": 63.6,
+          "changePct": 5.23,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -186743,8 +186883,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7969 聚達 現價 $63.0 (+4.24%)，量 500 張",
-              "score": 1
+              "title": "🚀【興櫃】7969 聚達 現價 $63.6 (+5.23%)，量 500 張",
+              "score": 2
             }
           ]
         },
@@ -186757,10 +186897,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 21.55,
-          "high": 20.96,
-          "low": 20.14,
-          "price": 20.55,
-          "changePct": -4.64,
+          "high": 21.42,
+          "low": 20.58,
+          "price": 21.0,
+          "changePct": -2.55,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -186771,7 +186911,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7972 三福生醫 現價 $20.55 (-4.64%)，量 500 張",
+              "title": "🚀【興櫃】7972 三福生醫 現價 $21.0 (-2.55%)，量 500 張",
               "score": -1
             }
           ]
@@ -186813,10 +186953,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 922.62,
-          "high": 953.7,
-          "low": 916.3,
-          "price": 935.0,
-          "changePct": 1.34,
+          "high": 949.62,
+          "low": 912.38,
+          "price": 931.0,
+          "changePct": 0.91,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -186827,7 +186967,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7975 佳宸 現價 $935.0 (+1.34%)，量 500 張",
+              "title": "🚀【興櫃】7975 佳宸 現價 $931.0 (+0.91%)，量 500 張",
               "score": 1
             }
           ]
@@ -186897,10 +187037,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 25.37,
-          "high": 26.11,
-          "low": 25.09,
-          "price": 25.6,
-          "changePct": 0.91,
+          "high": 26.01,
+          "low": 24.99,
+          "price": 25.5,
+          "changePct": 0.51,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -186911,7 +187051,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7979 中欣實業 現價 $25.6 (+0.91%)，量 500 張",
+              "title": "🚀【興櫃】7979 中欣實業 現價 $25.5 (+0.51%)，量 500 張",
               "score": 1
             }
           ]
@@ -186953,10 +187093,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 76.34,
-          "high": 75.48,
-          "low": 72.52,
-          "price": 74.0,
-          "changePct": -3.07,
+          "high": 81.6,
+          "low": 78.4,
+          "price": 80.0,
+          "changePct": 4.79,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -186967,8 +187107,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】7983 欣亞 現價 $74.0 (-3.07%)，量 500 張",
-              "score": -1
+              "title": "🚀【興櫃】7983 欣亞 現價 $80.0 (+4.79%)，量 500 張",
+              "score": 1
             }
           ]
         },
@@ -186981,10 +187121,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 297.99,
-          "high": 300.39,
-          "low": 288.61,
-          "price": 294.5,
-          "changePct": -1.17,
+          "high": 305.49,
+          "low": 293.51,
+          "price": 299.5,
+          "changePct": 0.51,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -186995,8 +187135,8 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】8098 慶康科技 現價 $294.5 (-1.17%)，量 500 張",
-              "score": -1
+              "title": "🚀【興櫃】8098 慶康科技 現價 $299.5 (+0.51%)，量 500 張",
+              "score": 1
             }
           ]
         },
@@ -187065,10 +187205,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 33.37,
-          "high": 38.76,
-          "low": 37.24,
-          "price": 38.0,
-          "changePct": 13.87,
+          "high": 40.14,
+          "low": 38.56,
+          "price": 39.35,
+          "changePct": 17.92,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -187079,7 +187219,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】8298 威睿 現價 $38.0 (+13.87%)，量 500 張",
+              "title": "🚀【興櫃】8298 威睿 現價 $39.35 (+17.92%)，量 500 張",
               "score": 2
             }
           ]
@@ -187177,10 +187317,10 @@
           "sectorCat": "EMERGING_STAR",
           "assetType": "STOCK",
           "open": 7.94,
-          "high": 8.1,
-          "low": 7.78,
-          "price": 7.94,
-          "changePct": 0.0,
+          "high": 8.43,
+          "low": 8.09,
+          "price": 8.26,
+          "changePct": 4.03,
           "volLots": 500,
           "pe": 26.5,
           "yield": 1.3,
@@ -187191,7 +187331,7 @@
           "haltReason": "興櫃無融券制度(無漲跌幅限制)",
           "news": [
             {
-              "title": "🚀【興櫃】8458 影一 現價 $7.94 (+0.0%)，量 500 張",
+              "title": "🚀【興櫃】8458 影一 現價 $8.26 (+4.03%)，量 500 張",
               "score": 1
             }
           ]
